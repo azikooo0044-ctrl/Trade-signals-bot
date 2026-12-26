@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "sent_today": 1,
+  "sent_today": 2,
   "active": {
     "BTCUSD_M5": {
       "symbol": "BTCUSD",
@@ -14,9 +14,23 @@
       "digits": 2,
       "status": "OPEN",
       "message_id": 11
+    },
+    "BTCUSD_M15": {
+      "symbol": "BTCUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 49402.4,
+      "sl": 49186.90857142857,
+      "tp1": 49564.018571428576,
+      "tp2": 49747.18628571429,
+      "tp3": 50005.77600000001,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 12
     }
   },
   "cooldowns": {
-    "BTCUSD_M5": 1798306845
+    "BTCUSD_M5": 1798306845,
+    "BTCUSD_M15": 1798307073
   }
 }
