@@ -2,8 +2,8 @@ name: Telegram Signal Bot (24/7)
 
 on:
   schedule:
-    # Проверка рынка каждые 15 минут (бесплатно, без телефона)
-    - cron: '*/15 * * * *'
+    # Проверка рынка каждые 10 минут (бесплатно, без телефона)
+    - cron: '*/10 * * * *'
   workflow_dispatch: # Кнопка ручного тестового запуска во вкладке Actions
 
 permissions:
@@ -36,8 +36,8 @@ jobs:
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
           SYMBOLS: "XAUUSD,EURUSD,GBPUSD,BTCUSD"
           TIMEFRAMES: "M15,H1,M5"
-          MAX_SIGNALS_PER_DAY: "5"
-          MIN_SCORE: "68"
+          MAX_SIGNALS_PER_DAY: "10"
+          MIN_SCORE: "70"
           MIN_STRATS: "8"
           TZ_OFFSET_HOURS: "5"
         run: python3 telegram_signal_bot.py
