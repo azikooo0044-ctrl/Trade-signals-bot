@@ -2,8 +2,7 @@
 """
 Автономный Telegram-бот сигналов для GitHub Actions (24/7, без телефона).
 - До 5 сигналов в день (сброс счётчика в 00:00 по времени Ташкента UTC+5)
-- Анализ 21 стратегии (тренд, импульс, уровни, Volume Profile POC, стакан крипто, Теория коробки, 4H Open + FVG)
-- Фильтр выходных Forex (с пт 22:00 UTC до вс 22:00 UTC работает только крипта)
+- Анализ 19+ стратегий (тренд, импульс, уровни, Volume Profile POC, стакан крипто)
 - Автоматические ответы о достижении TP1 / TP2 / TP3 / SL
 - Состояние сохраняется в bot_state.json
 """
@@ -439,21 +438,21 @@ def analyze(symbol: str, tf: str, htf_cs: List[Candle], ltf_cs: List[Candle], pr
             reasons_s.append(label_s)
 
     # 1. HTF Trend (EMA20 vs EMA50)
-    vote(htf_e20 > htf_e50, htf_e20 < htf_e50, 2.0, "Тренд HTF вверх", "Тренд HTF вниз")
+    vote(htf_e20 > htf_e50, htf_e20 < htf_e50, 2.0, "HTF trend up", "HTF trend down")
     # 2. LTF EMA20 vs EMA50
     vote(e20 > e50, e20 < e50, 1.5, "EMA 20 > 50", "EMA 20 < 50")
     # 3. Price vs EMA200
-    vote(price > e200, price < e200, 1.5, "Цена выше EMA200", "Цена ниже EMA200")
+    vote(price > e200, price < e200, 1.5, "Price above EMA200", "Price below EMA200")
     # 4. Hull MA 16
-    vote(price > hma16, price < hma16, 1.2, "Hull MA вверх", "Hull MA вниз")
+    vote(price > hma16, price < hma16, 1.2, "Hull MA up", "Hull MA down")
     # 5. RSI 14 regime
     vote(50 < r14 < 72 or r14 < 30, 28 < r14 < 50 or r14 > 70, 1.2, f"RSI {r14:.0f}", f"RSI {r14:.0f}")
     # 6. MACD histogram momentum
-    vote(mh > 0 and mh >= mh_prev, mh < 0 and mh <= mh_prev, 1.4, "MACD импульс +", "MACD импульс -")
+    vote(mh > 0 and mh >= mh_prev, mh < 0 and mh <= mh_prev, 1.4, "MACD momentum +", "MACD momentum -")
     # 7. ADX / DI directional strength
     vote(adx_v > 18 and pdi > mdi, adx_v > 18 and mdi > pdi, 1.5, f"ADX {adx_v:.0f} (DI+)", f"ADX {adx_v:.0f} (DI-)")
     # 8. Bollinger mean-reversion / trend push
-    vote(price <= bb_dn + 0.35 * a or price > bb_mid, price >= bb_up - 0.35 * a or price < bb_mid, 1.0, "Bollinger зона", "Bollinger зона")
+    vote(price <= bb_dn + 0.35 * a or price > bb_mid, price >= bb_up - 0.35 * a or price < bb_mid, 1.0, "Bollinger zone", "Bollinger zone")
     # 9. Stochastic 14
     vote(stoch_k < 35 or (45 < stoch_k < 80 and prev.c > prev.o), stoch_k > 65 or (20 < stoch_k < 55 and prev.c < prev.o), 1.0, "Stoch ↑", "Stoch ↓")
     # 10. CCI 20
@@ -465,21 +464,21 @@ def analyze(symbol: str, tf: str, htf_cs: List[Candle], ltf_cs: List[Candle], pr
     # 13. Price Action (pinbar / engulfing)
     bull_pa = (low_wick > body * 1.8 and prev.c >= prev.o) or (prev.c > prev.o and prev2.c < prev2.o and prev.c > prev2.o)
     bear_pa = (up_wick > body * 1.8 and prev.c <= prev.o) or (prev.c < prev.o and prev2.c > prev2.o and prev.c < prev2.o)
-    vote(bull_pa, bear_pa, 1.4, "Price Action бычий", "Price Action медвежий")
+    vote(bull_pa, bear_pa, 1.4, "Bullish Price Action", "Bearish Price Action")
     # 14. Market Structure / Breakout
-    vote(price > (sw_hi + sw_lo) / 2.0, price < (sw_hi + sw_lo) / 2.0, 1.1, "Структура HH/HL", "Структура LH/LL")
+    vote(price > (sw_hi + sw_lo) / 2.0, price < (sw_hi + sw_lo) / 2.0, 1.1, "HH/HL structure", "LH/LL structure")
     # 15. Volume Profile POC
-    vote(price >= poc, price < poc, 1.3, f"Выше POC", f"Ниже POC")
+    vote(price >= poc, price < poc, 1.3, f"Above POC", f"Below POC")
     # 16. Candle Close Strength
     close_pos = (prev.c - prev.l) / full
-    vote(close_pos > 0.65, close_pos < 0.35, 0.9, "Сильное закрытие", "Слабое закрытие")
+    vote(close_pos > 0.65, close_pos < 0.35, 0.9, "Strong close", "Weak close")
     # 17. Volatility / Choppiness trend filter
-    vote(chop < 55 and e20 > e50, chop < 55 and e20 < e50, 1.1, "Чистый тренд", "Чистый тренд")
+    vote(chop < 55 and e20 > e50, chop < 55 and e20 < e50, 1.1, "Clean trend", "Clean trend")
     # 18. Order Book imbalance (crypto)
     if is_crypto(symbol):
-        vote(ob > 0.08, ob < -0.08, 1.2, "Стакан BUY", "Стакан SELL")
+        vote(ob > 0.08, ob < -0.08, 1.2, "Orderbook BUY", "Orderbook SELL")
     # 19. EMA20 pullback zone
-    vote(abs(price - e20) <= 0.8 * a and e20 > e50, abs(price - e20) <= 0.8 * a and e20 < e50, 1.1, "Откат к EMA20", "Откат к EMA20")
+    vote(abs(price - e20) <= 0.8 * a and e20 > e50, abs(price - e20) <= 0.8 * a and e20 < e50, 1.1, "EMA20 pullback", "EMA20 pullback")
 
     # 20. Теория коробки (PDH / PDL — диапазон предыдущего дня + свеча подтверждения)
     box_middle_penalty = 0
@@ -494,21 +493,21 @@ def analyze(symbol: str, tf: str, htf_cs: List[Candle], ltf_cs: List[Candle], pr
             bull_box_conf = (prev.c > prev.o) and (prev.c > prev2.h)
             if box_pos >= 0.78:
                 if bear_box_conf:
-                    vote(False, True, 2.2, "", "Коробка PDH + подтверждение SELL")
+                    vote(False, True, 2.2, "", "PDH Box + SELL confirm")
                     box_note = f"PDH {pdh:.{digits_for(symbol)}f} (отбой)"
                 else:
-                    vote(False, True, 1.3, "", "У верха коробки (PDH)")
+                    vote(False, True, 1.3, "", "Near PDH Box top")
                     box_note = f"PDH {pdh:.{digits_for(symbol)}f}"
             elif box_pos <= 0.22:
                 if bull_box_conf:
-                    vote(True, False, 2.2, "Коробка PDL + подтверждение BUY", "")
+                    vote(True, False, 2.2, "PDL Box + BUY confirm", "")
                     box_note = f"PDL {pdl:.{digits_for(symbol)}f} (отбой)"
                 else:
-                    vote(True, False, 1.3, "У низа коробки (PDL)", "")
+                    vote(True, False, 1.3, "Near PDL Box bottom", "")
                     box_note = f"PDL {pdl:.{digits_for(symbol)}f}"
             elif 0.35 <= box_pos <= 0.65:
                 box_middle_penalty = 5
-                box_note = "середина коробки (осторожно)"
+                box_note = "середина коробки (осторожно)" 
 
     # 21. 4H Open + Снятие ликвидности + BOS + Имбаланс (FVG)
     if h4_cs and len(h4_cs) >= 2 and len(ltf_cs) >= 20:
@@ -639,21 +638,21 @@ def send_telegram(token: str, chat_id: str, text: str, reply_to: Optional[int] =
 def fmt_signal(sig: dict, count_today: int, max_today: int) -> str:
     d = sig["digits"]
     icon = "🟢" if sig["direction"] == "BUY" else "🔴"
-    act = "ПОКУПКА" if sig["direction"] == "BUY" else "ПРОДАЖА"
+    act = "BUY" if sig["direction"] == "BUY" else "SELL"
     if sig["order_type"] in ("LIMIT", "STOP"):
         act = f"{act} {sig['order_type']}"
     reasons = " • ".join(sig["reasons"])
     return (
         f"{icon} <b>{sig['symbol']} ({sig['tf']}) — {act}</b>\n"
-        f"Уверенность: <b>{sig['score']}%</b> ({sig['strats']} страт.) | {sig['source']}\n\n"
-        f"🎯 Вход: <code>{sig['entry']:.{d}f}</code>\n"
+        f"Confidence: <b>{sig['score']}%</b> ({sig['strats']} strats.) | {sig['source']}\n\n"
+        f"🎯 Entry: <code>{sig['entry']:.{d}f}</code>\n"
         f"🛑 SL: <code>{sig['sl']:.{d}f}</code>\n"
         f"✅ TP1 (0.75R): <code>{sig['tp1']:.{d}f}</code>\n"
         f"✅ TP2 (1.6R): <code>{sig['tp2']:.{d}f}</code>\n"
         f"✅ TP3 (2.8R): <code>{sig['tp3']:.{d}f}</code>\n\n"
         f"📊 POC: <code>{sig['poc']:.{d}f}</code> | RSI: {sig['rsi']:.1f}\n"
         f"🧠 {reasons}\n"
-        f"<i>Сигнал {count_today}/{max_today} за сегодня • Не является финсоветом</i>"
+        f"<i>Signal {count_today}/{max_today} today • Not financial advice</i>"
     )
 
 
@@ -676,17 +675,17 @@ def check_active_outcomes(state: dict, prices: Dict[str, float], token: str, cha
 
         text = None
         if hit_sl and status == "OPEN":
-            text = f"🛑 <b>{sym} ({idea['tf']})</b>: сработал SL <code>{idea['sl']:.{d}f}</code>. Идея закрыта."
+            text = f"🛑 <b>{sym} ({idea['tf']})</b>: SL hit <code>{idea['sl']:.{d}f}</code>. Setup closed."
             to_remove.append(key)
         elif hit_tp3:
-            text = f"🏆 <b>{sym} ({idea['tf']})</b>: достигнут <b>TP3</b> <code>{idea['tp3']:.{d}f}</code>! Идея полностью закрыта."
+            text = f"🏆 <b>{sym} ({idea['tf']})</b>: <b>TP3</b> hit <code>{idea['tp3']:.{d}f}</code>! Full target reached."
             to_remove.append(key)
         elif hit_tp2 and status in ("OPEN", "TP1_HIT"):
             idea["status"] = "TP2_HIT"
-            text = f"🔥 <b>{sym} ({idea['tf']})</b>: достигнут <b>TP2</b> <code>{idea['tp2']:.{d}f}</code>!"
+            text = f"🔥 <b>{sym} ({idea['tf']})</b>: <b>TP2</b> hit <code>{idea['tp2']:.{d}f}</code>!"
         elif hit_tp1 and status == "OPEN":
             idea["status"] = "TP1_HIT"
-            text = f"✅ <b>{sym} ({idea['tf']})</b>: достигнут <b>TP1</b> <code>{idea['tp1']:.{d}f}</code>! Можно перевести в безубыток."
+            text = f"✅ <b>{sym} ({idea['tf']})</b>: <b>TP1</b> hit <code>{idea['tp1']:.{d}f}</code>! Consider moving SL to breakeven."
 
         if text:
             if dry_run:
