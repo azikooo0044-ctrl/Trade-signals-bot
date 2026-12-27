@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "sent_today": 27,
+  "sent_today": 30,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -13,7 +13,7 @@
       "tp2": 42.88827428571428,
       "tp3": 43.46156571428571,
       "digits": 2,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 49
     },
     "SOLUSD_M5": {
@@ -170,20 +170,6 @@
       "status": "OPEN",
       "message_id": 60
     },
-    "ADAUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "ADAUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 0.127836,
-      "sl": 0.12724,
-      "tp1": 0.128283,
-      "tp2": 0.12878960000000003,
-      "tp3": 0.12950480000000003,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 61
-    },
     "LTCUSD_M5": {
       "chat_id": "-1005770996857",
       "symbol": "LTCUSD",
@@ -195,7 +181,7 @@
       "tp2": 42.740880000000004,
       "tp3": 43.12344000000001,
       "digits": 2,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 62
     },
     "XRPUSD_M15": {
@@ -239,6 +225,48 @@
       "digits": 2,
       "status": "OPEN",
       "message_id": 65
+    },
+    "LTCUSD_H1": {
+      "chat_id": "-1005770996857",
+      "symbol": "LTCUSD",
+      "tf": "H1",
+      "direction": "BUY",
+      "entry": 42.36314285714286,
+      "sl": 41.598571428571425,
+      "tp1": 42.93657142857144,
+      "tp2": 43.58645714285716,
+      "tp3": 44.50394285714288,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 66
+    },
+    "SOLUSD_H1": {
+      "chat_id": "-1005770996857",
+      "symbol": "SOLUSD",
+      "tf": "H1",
+      "direction": "BUY",
+      "entry": 60.25525714285714,
+      "sl": 59.312428571428576,
+      "tp1": 60.96237857142856,
+      "tp2": 61.76378285714284,
+      "tp3": 62.895177142857115,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 67
+    },
+    "SOLUSD_M15": {
+      "chat_id": "-1005770996857",
+      "symbol": "SOLUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 60.35,
+      "sl": 59.744499999999995,
+      "tp1": 60.804125000000006,
+      "tp2": 61.31880000000001,
+      "tp3": 62.04540000000002,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 68
     }
   },
   "cooldowns": {
@@ -257,14 +285,15 @@
     "LTCUSD_M5": 1798363021,
     "DOGEUSD_M15": 1798352510,
     "DOGEUSD_M5": 1798360401,
-    "SOLUSD_M15": 1798356728,
-    "SOLUSD_H1": 1798356858,
+    "SOLUSD_M15": 1798365448,
+    "SOLUSD_H1": 1798365316,
     "XRPUSD_M15": 1798363021,
     "XRPUSD_H1": 1798362762,
     "ADAUSD_M15": 1798363149,
-    "LTCUSD_M15": 1798360269
+    "LTCUSD_M15": 1798360269,
+    "LTCUSD_H1": 1798365316
   },
-  "sent_crypto_today": 27,
+  "sent_crypto_today": 30,
   "sent_forex_today": 0,
   "promo_date": "2026-12-27",
   "promo_hours_sent": [
