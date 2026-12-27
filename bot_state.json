@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "sent_today": 37,
+  "sent_today": 39,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -239,6 +239,34 @@
       "digits": 2,
       "status": "OPEN",
       "message_id": 90
+    },
+    "DOGEUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "DOGEUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 0.04874714285714286,
+      "sl": 0.04841857142857143,
+      "tp1": 0.04899357142857143,
+      "tp2": 0.04927285714285714,
+      "tp3": 0.049667142857142854,
+      "digits": 4,
+      "status": "OPEN",
+      "message_id": 96
+    },
+    "DOGEUSD_M15": {
+      "chat_id": "-1005770996857",
+      "symbol": "DOGEUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 0.048784914285714284,
+      "sl": 0.047758357142857144,
+      "tp1": 0.049554832142857136,
+      "tp2": 0.05042740571428571,
+      "tp3": 0.05165927428571428,
+      "digits": 4,
+      "status": "OPEN",
+      "message_id": 97
     }
   },
   "cooldowns": {
@@ -255,8 +283,8 @@
     "BNBUSD_M15": 1798362763,
     "ADAUSD_M5": 1798369527,
     "LTCUSD_M5": 1798363021,
-    "DOGEUSD_M15": 1798367498,
-    "DOGEUSD_M5": 1798360401,
+    "DOGEUSD_M15": 1798393794,
+    "DOGEUSD_M5": 1798393534,
     "SOLUSD_M15": 1798365448,
     "SOLUSD_H1": 1798365316,
     "XRPUSD_M15": 1798363021,
@@ -266,7 +294,7 @@
     "LTCUSD_H1": 1798365316,
     "DOGEUSD_H1": 1798375572
   },
-  "sent_crypto_today": 37,
+  "sent_crypto_today": 39,
   "sent_forex_today": 0,
   "promo_date": "2026-12-27",
   "promo_hours_sent": [
