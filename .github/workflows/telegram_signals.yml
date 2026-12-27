@@ -37,7 +37,7 @@ jobs:
           SYMBOLS: "XAUUSD,EURUSD,GBPUSD,BTCUSD"
           TIMEFRAMES: "M15,H1,M5"
           MAX_SIGNALS_PER_DAY: "10"
-          MIN_SCORE: "70"
+          MIN_SCORE: "75"
           MIN_STRATS: "8"
           TZ_OFFSET_HOURS: "5"
         run: python3 telegram_signal_bot.py
