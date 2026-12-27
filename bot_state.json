@@ -44,20 +44,6 @@
       "status": "TP1_HIT",
       "message_id": 53
     },
-    "BNBUSD_H1": {
-      "chat_id": "-1005770996857",
-      "symbol": "BNBUSD",
-      "tf": "H1",
-      "direction": "BUY",
-      "entry": 469.68497142857143,
-      "sl": 463.3552857142857,
-      "tp1": 474.43223571428575,
-      "tp2": 479.8124685714286,
-      "tp3": 487.40809142857154,
-      "digits": 2,
-      "status": "OPEN",
-      "message_id": 54
-    },
     "ETHUSD_M15": {
       "chat_id": "-1005770996857",
       "symbol": "ETHUSD",
@@ -170,20 +156,6 @@
       "status": "TP1_HIT",
       "message_id": 68
     },
-    "DOGEUSD_H1": {
-      "chat_id": "-1005770996857",
-      "symbol": "DOGEUSD",
-      "tf": "H1",
-      "direction": "BUY",
-      "entry": 0.04885,
-      "sl": 0.04813492857142857,
-      "tp1": 0.049386303571428564,
-      "tp2": 0.04999411428571428,
-      "tp3": 0.05085219999999999,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 77
-    },
     "ETHUSD_M5": {
       "chat_id": "-1005770996857",
       "symbol": "ETHUSD",
@@ -212,20 +184,6 @@
       "status": "TP1_HIT",
       "message_id": 89
     },
-    "BNBUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "BNBUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 469.57,
-      "sl": 463.9105,
-      "tp1": 473.814625,
-      "tp2": 478.62519999999995,
-      "tp3": 485.41659999999996,
-      "digits": 2,
-      "status": "OPEN",
-      "message_id": 90
-    },
     "DOGEUSD_M5": {
       "chat_id": "-1005770996857",
       "symbol": "DOGEUSD",
@@ -253,34 +211,6 @@
       "digits": 4,
       "status": "OPEN",
       "message_id": 97
-    },
-    "XRPUSD_M15": {
-      "chat_id": "-1005770996857",
-      "symbol": "XRPUSD",
-      "tf": "M15",
-      "direction": "BUY",
-      "entry": 0.8076182857142857,
-      "sl": 0.7925671428571429,
-      "tp1": 0.8189066428571429,
-      "tp2": 0.8317001142857142,
-      "tp3": 0.8497614857142857,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 104
-    },
-    "ADAUSD_M15": {
-      "chat_id": "-1005770996857",
-      "symbol": "ADAUSD",
-      "tf": "M15",
-      "direction": "BUY",
-      "entry": 0.1272377142857143,
-      "sl": 0.12414785714285713,
-      "tp1": 0.12955510714285715,
-      "tp2": 0.13218148571428573,
-      "tp3": 0.13588931428571432,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 108
     },
     "XAGUSD_M15": {
       "chat_id": "-1005770996857",
