@@ -16,34 +16,6 @@
       "status": "TP1_HIT",
       "message_id": 49
     },
-    "SOLUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "SOLUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 60.42662857142857,
-      "sl": 60.008714285714284,
-      "tp1": 60.74006428571429,
-      "tp2": 61.095291428571436,
-      "tp3": 61.59678857142858,
-      "digits": 2,
-      "status": "OPEN",
-      "message_id": 50
-    },
-    "DOGEUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "DOGEUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 0.0489428,
-      "sl": 0.0485745,
-      "tp1": 0.049219025,
-      "tp2": 0.049532080000000006,
-      "tp3": 0.049974040000000004,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 51
-    },
     "ETHUSD_H1": {
       "chat_id": "-1005770996857",
       "symbol": "ETHUSD",
@@ -114,20 +86,6 @@
       "status": "OPEN",
       "message_id": 56
     },
-    "XRPUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "XRPUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 0.8080222857142857,
-      "sl": 0.8021521428571429,
-      "tp1": 0.8124248928571428,
-      "tp2": 0.8174145142857142,
-      "tp3": 0.8244586857142856,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 57
-    },
     "XRPUSD_H1": {
       "chat_id": "-1005770996857",
       "symbol": "XRPUSD",
@@ -184,48 +142,6 @@
       "status": "TP2_HIT",
       "message_id": 62
     },
-    "XRPUSD_M15": {
-      "chat_id": "-1005770996857",
-      "symbol": "XRPUSD",
-      "tf": "M15",
-      "direction": "BUY",
-      "entry": 0.8064,
-      "sl": 0.8005950000000001,
-      "tp1": 0.8107537499999999,
-      "tp2": 0.815688,
-      "tp3": 0.8226539999999999,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 63
-    },
-    "ADAUSD_M15": {
-      "chat_id": "-1005770996857",
-      "symbol": "ADAUSD",
-      "tf": "M15",
-      "direction": "BUY",
-      "entry": 0.1276742857142857,
-      "sl": 0.12598214285714285,
-      "tp1": 0.12894339285714285,
-      "tp2": 0.1303817142857143,
-      "tp3": 0.13241228571428573,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 64
-    },
-    "ETHUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "ETHUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 1596.4752,
-      "sl": 1584.9005000000002,
-      "tp1": 1605.156225,
-      "tp2": 1614.99472,
-      "tp3": 1628.8843599999998,
-      "digits": 2,
-      "status": "OPEN",
-      "message_id": 65
-    },
     "LTCUSD_H1": {
       "chat_id": "-1005770996857",
       "symbol": "LTCUSD",
@@ -267,48 +183,6 @@
       "digits": 2,
       "status": "OPEN",
       "message_id": 68
-    },
-    "BNBUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "BNBUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 470.2,
-      "sl": 468.44092857142857,
-      "tp1": 471.51930357142857,
-      "tp2": 473.01451428571426,
-      "tp3": 475.12539999999996,
-      "digits": 2,
-      "status": "OPEN",
-      "message_id": 72
-    },
-    "DOGEUSD_M15": {
-      "chat_id": "-1005770996857",
-      "symbol": "DOGEUSD",
-      "tf": "M15",
-      "direction": "BUY",
-      "entry": 0.04887,
-      "sl": 0.04834242857142857,
-      "tp1": 0.049265678571428564,
-      "tp2": 0.049714114285714275,
-      "tp3": 0.05034719999999999,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 73
-    },
-    "ADAUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "ADAUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 0.1272,
-      "sl": 0.12664214285714287,
-      "tp1": 0.12761839285714285,
-      "tp2": 0.12809257142857142,
-      "tp3": 0.128762,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 74
     },
     "DOGEUSD_H1": {
       "chat_id": "-1005770996857",
