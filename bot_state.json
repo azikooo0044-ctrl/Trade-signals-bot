@@ -12,7 +12,7 @@
       "tp2": 49657.36628571427,
       "tp3": 49842.81599999998,
       "digits": 2,
-      "status": "TP1_HIT",
+      "status": "TP2_HIT",
       "message_id": 11
     },
     "BTCUSD_M15": {
@@ -142,7 +142,7 @@
       "tp2": 0.1276147428571429,
       "tp3": 0.1283316571428572,
       "digits": 4,
-      "status": "TP1_HIT",
+      "status": "TP2_HIT",
       "message_id": 21
     },
     "LTCUSD_M5": {
