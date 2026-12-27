@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "sent_today": 34,
+  "sent_today": 35,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -197,13 +197,27 @@
       "digits": 4,
       "status": "OPEN",
       "message_id": 77
+    },
+    "ETHUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "ETHUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 1591.92,
+      "sl": 1564.8302142857144,
+      "tp1": 1612.2373392857144,
+      "tp2": 1635.263657142857,
+      "tp3": 1667.7713999999999,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 87
     }
   },
   "cooldowns": {
     "BTCUSD_M5": 1798362891,
     "BTCUSD_M15": 1798360798,
     "BTCUSD_H1": 1798360534,
-    "ETHUSD_M5": 1798363150,
+    "ETHUSD_M5": 1798381070,
     "SOLUSD_M5": 1798360401,
     "BNBUSD_H1": 1798360666,
     "ETHUSD_H1": 1798360533,
@@ -224,11 +238,12 @@
     "LTCUSD_H1": 1798365316,
     "DOGEUSD_H1": 1798375572
   },
-  "sent_crypto_today": 34,
+  "sent_crypto_today": 35,
   "sent_forex_today": 0,
   "promo_date": "2026-12-27",
   "promo_hours_sent": [
-    12
+    12,
+    19
   ],
-  "last_promo_idx": 0
+  "last_promo_idx": 1
 }
