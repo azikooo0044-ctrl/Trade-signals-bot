@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "sent_today": 43,
+  "date": "2026-12-28",
+  "sent_today": 0,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -350,12 +350,9 @@
     "LTCUSD_H1": 1798365316,
     "DOGEUSD_H1": 1798375572
   },
-  "sent_crypto_today": 43,
+  "sent_crypto_today": 0,
   "sent_forex_today": 0,
-  "promo_date": "2026-12-27",
-  "promo_hours_sent": [
-    12,
-    19
-  ],
+  "promo_date": "2026-12-28",
+  "promo_hours_sent": [],
   "last_promo_idx": 1
 }
