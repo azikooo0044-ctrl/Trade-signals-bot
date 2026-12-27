@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "sent_today": 32,
+  "sent_today": 33,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -295,6 +295,20 @@
       "digits": 4,
       "status": "OPEN",
       "message_id": 73
+    },
+    "ADAUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "ADAUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 0.1272,
+      "sl": 0.12664214285714287,
+      "tp1": 0.12761839285714285,
+      "tp2": 0.12809257142857142,
+      "tp3": 0.128762,
+      "digits": 4,
+      "status": "OPEN",
+      "message_id": 74
     }
   },
   "cooldowns": {
@@ -309,7 +323,7 @@
     "BNBUSD_M5": 1798367497,
     "ETHUSD_M15": 1798360667,
     "BNBUSD_M15": 1798362763,
-    "ADAUSD_M5": 1798362892,
+    "ADAUSD_M5": 1798369527,
     "LTCUSD_M5": 1798363021,
     "DOGEUSD_M15": 1798367498,
     "DOGEUSD_M5": 1798360401,
@@ -321,7 +335,7 @@
     "LTCUSD_M15": 1798360269,
     "LTCUSD_H1": 1798365316
   },
-  "sent_crypto_today": 32,
+  "sent_crypto_today": 33,
   "sent_forex_today": 0,
   "promo_date": "2026-12-27",
   "promo_hours_sent": [
