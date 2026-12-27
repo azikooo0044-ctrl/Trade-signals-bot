@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "sent_today": 9,
+  "sent_today": 10,
   "active": {
     "BTCUSD_M5": {
       "symbol": "BTCUSD",
@@ -248,6 +248,19 @@
       "digits": 4,
       "status": "OPEN",
       "message_id": 44
+    },
+    "ADAUSD_M15": {
+      "symbol": "ADAUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 0.12749257142857143,
+      "sl": 0.12559928571428572,
+      "tp1": 0.1289125357142857,
+      "tp2": 0.13052182857142855,
+      "tp3": 0.1327937714285714,
+      "digits": 4,
+      "status": "OPEN",
+      "message_id": 45
     }
   },
   "cooldowns": {
@@ -269,8 +282,14 @@
     "SOLUSD_M15": 1798356728,
     "SOLUSD_H1": 1798356858,
     "XRPUSD_M15": 1798356996,
-    "XRPUSD_H1": 1798357258
+    "XRPUSD_H1": 1798357258,
+    "ADAUSD_M15": 1798357657
   },
-  "sent_crypto_today": 9,
-  "sent_forex_today": 0
+  "sent_crypto_today": 10,
+  "sent_forex_today": 0,
+  "promo_date": "2026-12-27",
+  "promo_hours_sent": [
+    12
+  ],
+  "last_promo_idx": 0
 }
