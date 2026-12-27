@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "sent_today": 0,
+  "sent_today": 2,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -295,6 +295,34 @@
       "digits": 4,
       "status": "OPEN",
       "message_id": 108
+    },
+    "XAGUSD_M15": {
+      "chat_id": "-1005770996857",
+      "symbol": "XAGUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 42.7400016784668,
+      "sl": 42.236177471705844,
+      "tp1": 43.11786983353751,
+      "tp2": 43.54612040928432,
+      "tp3": 44.15070945739747,
+      "digits": 3,
+      "status": "OPEN",
+      "message_id": 113
+    },
+    "XAGUSD_H1": {
+      "chat_id": "-1005770996857",
+      "symbol": "XAGUSD",
+      "tf": "H1",
+      "direction": "BUY",
+      "entry": 42.72115546090262,
+      "sl": 40.75670710972377,
+      "tp1": 44.19449172428676,
+      "tp2": 45.864272822788784,
+      "tp3": 48.22161084420341,
+      "digits": 3,
+      "status": "OPEN",
+      "message_id": 114
     }
   },
   "cooldowns": {
@@ -320,10 +348,12 @@
     "ADAUSD_M15": 1798395643,
     "LTCUSD_M15": 1798360269,
     "LTCUSD_H1": 1798365316,
-    "DOGEUSD_H1": 1798375572
+    "DOGEUSD_H1": 1798375572,
+    "XAGUSD_M15": 1798409930,
+    "XAGUSD_H1": 1798410063
   },
   "sent_crypto_today": 0,
-  "sent_forex_today": 0,
+  "sent_forex_today": 2,
   "promo_date": "2026-12-28",
   "promo_hours_sent": [],
   "last_promo_idx": 1
