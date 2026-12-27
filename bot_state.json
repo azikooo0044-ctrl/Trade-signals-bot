@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "sent_today": 39,
+  "sent_today": 43,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -41,7 +41,7 @@
       "tp2": 50815.379771428554,
       "tp3": 51712.6170285714,
       "digits": 2,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 53
     },
     "BNBUSD_H1": {
@@ -69,7 +69,7 @@
       "tp2": 1626.3648571428566,
       "tp3": 1650.0481428571422,
       "digits": 2,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 55
     },
     "BTCUSD_M15": {
@@ -83,7 +83,7 @@
       "tp2": 50704.51108571428,
       "tp3": 51425.664114285704,
       "digits": 2,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 56
     },
     "XRPUSD_H1": {
@@ -111,7 +111,7 @@
       "tp2": 475.09787428571434,
       "tp3": 478.9963657142858,
       "digits": 2,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 59
     },
     "BTCUSD_M5": {
@@ -167,7 +167,7 @@
       "tp2": 61.76378285714284,
       "tp3": 62.895177142857115,
       "digits": 2,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 67
     },
     "SOLUSD_M15": {
@@ -223,7 +223,7 @@
       "tp2": 61.76691428571429,
       "tp3": 62.75460000000001,
       "digits": 2,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 89
     },
     "BNBUSD_M5": {
@@ -251,7 +251,7 @@
       "tp2": 0.04927285714285714,
       "tp3": 0.049667142857142854,
       "digits": 4,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 96
     },
     "DOGEUSD_M15": {
@@ -267,6 +267,62 @@
       "digits": 4,
       "status": "OPEN",
       "message_id": 97
+    },
+    "ADAUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "ADAUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 0.12721542857142856,
+      "sl": 0.12552071428571426,
+      "tp1": 0.12848646428571428,
+      "tp2": 0.12992697142857143,
+      "tp3": 0.1319606285714286,
+      "digits": 4,
+      "status": "OPEN",
+      "message_id": 103
+    },
+    "XRPUSD_M15": {
+      "chat_id": "-1005770996857",
+      "symbol": "XRPUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 0.8076182857142857,
+      "sl": 0.7925671428571429,
+      "tp1": 0.8189066428571429,
+      "tp2": 0.8317001142857142,
+      "tp3": 0.8497614857142857,
+      "digits": 4,
+      "status": "OPEN",
+      "message_id": 104
+    },
+    "XRPUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "XRPUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 0.8085880000000001,
+      "sl": 0.79992,
+      "tp1": 0.8150890000000002,
+      "tp2": 0.8224568000000003,
+      "tp3": 0.8328584000000004,
+      "digits": 4,
+      "status": "OPEN",
+      "message_id": 107
+    },
+    "ADAUSD_M15": {
+      "chat_id": "-1005770996857",
+      "symbol": "ADAUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 0.1272377142857143,
+      "sl": 0.12414785714285713,
+      "tp1": 0.12955510714285715,
+      "tp2": 0.13218148571428573,
+      "tp3": 0.13588931428571432,
+      "digits": 4,
+      "status": "OPEN",
+      "message_id": 108
     }
   },
   "cooldowns": {
@@ -277,24 +333,24 @@
     "SOLUSD_M5": 1798383636,
     "BNBUSD_H1": 1798360666,
     "ETHUSD_H1": 1798360533,
-    "XRPUSD_M5": 1798360798,
+    "XRPUSD_M5": 1798395510,
     "BNBUSD_M5": 1798384030,
     "ETHUSD_M15": 1798360667,
     "BNBUSD_M15": 1798362763,
-    "ADAUSD_M5": 1798369527,
+    "ADAUSD_M5": 1798395376,
     "LTCUSD_M5": 1798363021,
     "DOGEUSD_M15": 1798393794,
     "DOGEUSD_M5": 1798393534,
     "SOLUSD_M15": 1798365448,
     "SOLUSD_H1": 1798365316,
-    "XRPUSD_M15": 1798363021,
+    "XRPUSD_M15": 1798395376,
     "XRPUSD_H1": 1798362762,
-    "ADAUSD_M15": 1798363149,
+    "ADAUSD_M15": 1798395643,
     "LTCUSD_M15": 1798360269,
     "LTCUSD_H1": 1798365316,
     "DOGEUSD_H1": 1798375572
   },
-  "sent_crypto_today": 39,
+  "sent_crypto_today": 43,
   "sent_forex_today": 0,
   "promo_date": "2026-12-27",
   "promo_hours_sent": [
