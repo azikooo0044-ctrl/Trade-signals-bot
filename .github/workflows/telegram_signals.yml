@@ -2,8 +2,8 @@ name: Telegram Signal Bot (24/7)
 
 on:
   schedule:
-    # Проверка рынка каждые 2 минут (бесплатно, без телефона)
-    - cron: '*/2 * * * *'
+    # Запускается каждые 15 мин; внутри одного запуска делает 5 проверок каждые 2 мин -> затем пауза 5 мин
+    - cron: '*/15 * * * *'
   workflow_dispatch: # Кнопка ручного тестового запуска во вкладке Actions
 
 permissions:
@@ -16,7 +16,7 @@ concurrency:
 jobs:
   scan-and-send:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
 
     steps:
       - name: Checkout repository
@@ -30,16 +30,19 @@ jobs:
       - name: Install requests
         run: pip install --quiet requests
 
-      - name: Run Signal Bot
+      - name: Run Signal Bot (5 checks x 2 min, then 5 min pause)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
-          SYMBOLS: "XAUUSD,EURUSD,GBPUSD,BTCUSD"
+          SYMBOLS: "XAUUSD,XAGUSD,EURUSD,GBPUSD,USDJPY,EURJPY,GBPJPY,AUDUSD,USDCAD,USDCHF,NZDUSD,BTCUSD,ETHUSD,SOLUSD,BNBUSD,XRPUSD,DOGEUSD,LTCUSD,ADAUSD"
           TIMEFRAMES: "M15,H1,M5"
           MAX_SIGNALS_PER_DAY: "10"
-          MIN_SCORE: "67"
-          MIN_STRATS: "8"
+          MIN_SCORE: "70"
+          MIN_STRATS: "7"
           TZ_OFFSET_HOURS: "5"
+          CHECKS_PER_BATCH: "5"
+          CHECK_INTERVAL_SEC: "120"
+          PAUSE_AFTER_BATCH_SEC: "300"
         run: python3 telegram_signal_bot.py
 
       - name: Save bot state (daily counter & active ideas)
