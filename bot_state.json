@@ -86,20 +86,6 @@
       "status": "TP1_HIT",
       "message_id": 56
     },
-    "XRPUSD_H1": {
-      "chat_id": "-1005770996857",
-      "symbol": "XRPUSD",
-      "tf": "H1",
-      "direction": "BUY",
-      "entry": 0.8064,
-      "sl": 0.7960414285714286,
-      "tp1": 0.8141689285714286,
-      "tp2": 0.8229737142857143,
-      "tp3": 0.835404,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 58
-    },
     "BNBUSD_M15": {
       "chat_id": "-1005770996857",
       "symbol": "BNBUSD",
