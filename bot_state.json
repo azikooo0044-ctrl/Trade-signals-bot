@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "sent_today": 0,
+  "sent_today": 8,
   "active": {
     "BTCUSD_M5": {
       "symbol": "BTCUSD",
@@ -40,11 +40,123 @@
       "digits": 2,
       "status": "OPEN",
       "message_id": 15
+    },
+    "ETHUSD_M5": {
+      "symbol": "ETHUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 1578.8,
+      "sl": 1576.0717142857143,
+      "tp1": 1580.8462142857143,
+      "tp2": 1583.165257142857,
+      "tp3": 1586.4391999999998,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 13
+    },
+    "SOLUSD_M5": {
+      "symbol": "SOLUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 59.95,
+      "sl": 59.78028571428571,
+      "tp1": 60.07728571428572,
+      "tp2": 60.22154285714287,
+      "tp3": 60.42520000000002,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 14
+    },
+    "BNBUSD_H1": {
+      "symbol": "BNBUSD",
+      "tf": "H1",
+      "direction": "BUY",
+      "entry": 467.57800000000003,
+      "sl": 461.405,
+      "tp1": 472.2077500000001,
+      "tp2": 477.45480000000015,
+      "tp3": 484.8624000000002,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 15
+    },
+    "ETHUSD_H1": {
+      "symbol": "ETHUSD",
+      "tf": "H1",
+      "direction": "BUY",
+      "entry": 1578.99,
+      "sl": 1553.826,
+      "tp1": 1597.863,
+      "tp2": 1619.2524,
+      "tp3": 1649.4492,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 16
+    },
+    "XRPUSD_M5": {
+      "symbol": "XRPUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 0.8030302857142857,
+      "sl": 0.8010471428571428,
+      "tp1": 0.8045176428571428,
+      "tp2": 0.8062033142857142,
+      "tp3": 0.8085830857142857,
+      "digits": 4,
+      "status": "OPEN",
+      "message_id": 17
+    },
+    "BNBUSD_M5": {
+      "symbol": "BNBUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 468.09,
+      "sl": 466.8365,
+      "tp1": 469.03012499999994,
+      "tp2": 470.09559999999993,
+      "tp3": 471.5997999999999,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 18
+    },
+    "ETHUSD_M15": {
+      "symbol": "ETHUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 1579.1,
+      "sl": 1573.2105714285715,
+      "tp1": 1583.5170714285712,
+      "tp2": 1588.5230857142853,
+      "tp3": 1595.5903999999996,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 19
+    },
+    "BNBUSD_M15": {
+      "symbol": "BNBUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 467.84108571428567,
+      "sl": 464.96664285714286,
+      "tp1": 469.99691785714276,
+      "tp2": 472.44019428571414,
+      "tp3": 475.8895257142855,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 20
     }
   },
   "cooldowns": {
     "BTCUSD_M5": 1798306845,
     "BTCUSD_M15": 1798307073,
-    "BTCUSD_H1": 1798308447
+    "BTCUSD_H1": 1798308447,
+    "ETHUSD_M5": 1798351117,
+    "SOLUSD_M5": 1798351118,
+    "BNBUSD_H1": 1798351118,
+    "ETHUSD_H1": 1798351248,
+    "XRPUSD_M5": 1798351248,
+    "BNBUSD_M5": 1798351248,
+    "ETHUSD_M15": 1798351377,
+    "BNBUSD_M15": 1798351378
   }
 }
