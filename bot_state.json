@@ -268,20 +268,6 @@
       "status": "OPEN",
       "message_id": 97
     },
-    "ADAUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "ADAUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 0.12721542857142856,
-      "sl": 0.12552071428571426,
-      "tp1": 0.12848646428571428,
-      "tp2": 0.12992697142857143,
-      "tp3": 0.1319606285714286,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 103
-    },
     "XRPUSD_M15": {
       "chat_id": "-1005770996857",
       "symbol": "XRPUSD",
@@ -295,20 +281,6 @@
       "digits": 4,
       "status": "OPEN",
       "message_id": 104
-    },
-    "XRPUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "XRPUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 0.8085880000000001,
-      "sl": 0.79992,
-      "tp1": 0.8150890000000002,
-      "tp2": 0.8224568000000003,
-      "tp3": 0.8328584000000004,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 107
     },
     "ADAUSD_M15": {
       "chat_id": "-1005770996857",
