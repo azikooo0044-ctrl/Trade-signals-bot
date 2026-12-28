@@ -223,7 +223,7 @@
       "tp2": 1.4389280576705934,
       "tp3": 1.4417288074493408,
       "digits": 5,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 134
     },
     "EURJPY_M5": {
@@ -393,20 +393,6 @@
       "digits": 3,
       "status": "OPEN",
       "message_id": 176
-    },
-    "NZDUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "NZDUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 0.5379525423049927,
-      "sl": 0.5373726376465389,
-      "tp1": 0.538387470798833,
-      "tp2": 0.5388803897585188,
-      "tp3": 0.5395762753486634,
-      "digits": 5,
-      "status": "OPEN",
-      "message_id": 177
     },
     "XAGUSD_M5": {
       "chat_id": "-1005770996857",
