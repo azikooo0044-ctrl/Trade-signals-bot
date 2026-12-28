@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "sent_today": 13,
+  "sent_today": 14,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -561,6 +561,20 @@
       "digits": 4,
       "status": "OPEN",
       "message_id": 200
+    },
+    "NZDUSD_M15": {
+      "chat_id": "-1005770996857",
+      "symbol": "NZDUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 0.5378946661949158,
+      "sl": 0.537100687623024,
+      "tp1": 0.5384901501238346,
+      "tp2": 0.5391650319099426,
+      "tp3": 0.5401178061962127,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 201
     }
   },
   "cooldowns": {
@@ -610,10 +624,11 @@
     "AUDUSD_M15": 1798485315,
     "NZDUSD_H1": 1798490543,
     "XAUUSD_M5": 1798490683,
-    "USDCAD_H1": 1798492907
+    "USDCAD_H1": 1798492907,
+    "NZDUSD_M15": 1798496030
   },
   "sent_crypto_today": 6,
-  "sent_forex_today": 7,
+  "sent_forex_today": 8,
   "promo_date": "2026-12-29",
   "promo_hours_sent": [],
   "last_promo_idx": 3
