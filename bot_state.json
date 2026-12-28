@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "sent_today": 14,
+  "sent_today": 16,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -520,20 +520,6 @@
       "status": "OPEN",
       "message_id": 197
     },
-    "GBPUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "GBPUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 1.2774437618255616,
-      "sl": 1.2769567847251893,
-      "tp1": 1.2778089946508409,
-      "tp2": 1.2782229251861574,
-      "tp3": 1.2788072977066043,
-      "digits": 5,
-      "status": "OPEN",
-      "message_id": 198
-    },
     "DOGEUSD_M15": {
       "chat_id": "-1005770996857",
       "symbol": "DOGEUSD",
@@ -575,6 +561,34 @@
       "digits": 5,
       "status": "OPEN",
       "message_id": 201
+    },
+    "EURUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "EURUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 1.067411676815578,
+      "sl": 1.0669593138354165,
+      "tp1": 1.067750949050699,
+      "tp2": 1.0681354575838362,
+      "tp3": 1.0686782931600298,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 202
+    },
+    "ADAUSD_M15": {
+      "chat_id": "-1005770996857",
+      "symbol": "ADAUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 0.12282857142857143,
+      "sl": 0.12153928571428571,
+      "tp1": 0.12379553571428571,
+      "tp2": 0.12489142857142857,
+      "tp3": 0.12643857142857143,
+      "digits": 4,
+      "status": "OPEN",
+      "message_id": 203
     }
   },
   "cooldowns": {
@@ -597,7 +611,7 @@
     "SOLUSD_H1": 1798365316,
     "XRPUSD_M15": 1798493480,
     "XRPUSD_H1": 1798362762,
-    "ADAUSD_M15": 1798395643,
+    "ADAUSD_M15": 1798498595,
     "LTCUSD_M15": 1798360269,
     "LTCUSD_H1": 1798365316,
     "DOGEUSD_H1": 1798375572,
@@ -625,10 +639,11 @@
     "NZDUSD_H1": 1798490543,
     "XAUUSD_M5": 1798490683,
     "USDCAD_H1": 1798492907,
-    "NZDUSD_M15": 1798496030
+    "NZDUSD_M15": 1798496030,
+    "EURUSD_M5": 1798498453
   },
-  "sent_crypto_today": 6,
-  "sent_forex_today": 8,
+  "sent_crypto_today": 7,
+  "sent_forex_today": 9,
   "promo_date": "2026-12-29",
   "promo_hours_sent": [],
   "last_promo_idx": 3
