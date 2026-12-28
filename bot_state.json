@@ -366,20 +366,6 @@
       "status": "OPEN",
       "message_id": 172
     },
-    "GBPUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "GBPUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 1.2779071078981672,
-      "sl": 1.2768543796879905,
-      "tp1": 1.2786966540557998,
-      "tp2": 1.2795914730344498,
-      "tp3": 1.2808547468866618,
-      "digits": 5,
-      "status": "OPEN",
-      "message_id": 174
-    },
     "AUDUSD_M5": {
       "chat_id": "-1005770996857",
       "symbol": "AUDUSD",
