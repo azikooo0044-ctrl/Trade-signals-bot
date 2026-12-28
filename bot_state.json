@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "sent_today": 25,
+  "date": "2026-12-29",
+  "sent_today": 3,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -393,13 +393,55 @@
       "digits": 3,
       "status": "OPEN",
       "message_id": 176
+    },
+    "AUDUSD_M15": {
+      "chat_id": "-1005770996857",
+      "symbol": "AUDUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 0.6509749334199088,
+      "sl": 0.6496677436998912,
+      "tp1": 0.6519553257099219,
+      "tp2": 0.6530664369719368,
+      "tp3": 0.6546350646359579,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 183
+    },
+    "NZDUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "NZDUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 0.537924804006304,
+      "sl": 0.537117464201791,
+      "tp1": 0.5385303088596889,
+      "tp2": 0.539216547693525,
+      "tp3": 0.5401853554589406,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 184
+    },
+    "ETHUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "ETHUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 1545.3169714285716,
+      "sl": 1538.6102857142857,
+      "tp1": 1550.346985714286,
+      "tp2": 1556.047668571429,
+      "tp3": 1564.095691428572,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 185
     }
   },
   "cooldowns": {
     "BTCUSD_M5": 1798362891,
     "BTCUSD_M15": 1798360798,
     "BTCUSD_H1": 1798360534,
-    "ETHUSD_M5": 1798381070,
+    "ETHUSD_M5": 1798485604,
     "SOLUSD_M5": 1798383636,
     "BNBUSD_H1": 1798360666,
     "ETHUSD_H1": 1798360533,
@@ -437,15 +479,13 @@
     "GBPJPY_H1": 1798447782,
     "USDCHF_H1": 1798469351,
     "AUDUSD_M5": 1798472795,
-    "NZDUSD_M5": 1798473081,
-    "XAGUSD_M5": 1798473227
+    "NZDUSD_M5": 1798485460,
+    "XAGUSD_M5": 1798473227,
+    "AUDUSD_M15": 1798485315
   },
   "sent_crypto_today": 1,
-  "sent_forex_today": 24,
-  "promo_date": "2026-12-28",
-  "promo_hours_sent": [
-    12,
-    19
-  ],
+  "sent_forex_today": 2,
+  "promo_date": "2026-12-29",
+  "promo_hours_sent": [],
   "last_promo_idx": 3
 }
