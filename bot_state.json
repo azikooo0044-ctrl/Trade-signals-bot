@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "sent_today": 2,
+  "sent_today": 5,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -239,6 +239,48 @@
       "digits": 3,
       "status": "OPEN",
       "message_id": 114
+    },
+    "EURUSD_M15": {
+      "chat_id": "-1005770996857",
+      "symbol": "EURUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 1.0711219991956438,
+      "sl": 1.0696393293993813,
+      "tp1": 1.0722340015428407,
+      "tp2": 1.0734942708696638,
+      "tp3": 1.0752734746251786,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 121
+    },
+    "GBPUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "GBPUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 1.2793703392573765,
+      "sl": 1.2772983159337725,
+      "tp1": 1.2809243567500794,
+      "tp2": 1.282685576575143,
+      "tp3": 1.2851720045634678,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 122
+    },
+    "USDCAD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "USDCAD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 1.4342800378799438,
+      "sl": 1.433174444947924,
+      "tp1": 1.4351092325789587,
+      "tp2": 1.4360489865711756,
+      "tp3": 1.4373756980895993,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 123
     }
   },
   "cooldowns": {
@@ -266,10 +308,13 @@
     "LTCUSD_H1": 1798365316,
     "DOGEUSD_H1": 1798375572,
     "XAGUSD_M15": 1798409930,
-    "XAGUSD_H1": 1798410063
+    "XAGUSD_H1": 1798410063,
+    "EURUSD_M15": 1798417215,
+    "GBPUSD_M5": 1798417216,
+    "USDCAD_M5": 1798417654
   },
   "sent_crypto_today": 0,
-  "sent_forex_today": 2,
+  "sent_forex_today": 5,
   "promo_date": "2026-12-28",
   "promo_hours_sent": [],
   "last_promo_idx": 1
