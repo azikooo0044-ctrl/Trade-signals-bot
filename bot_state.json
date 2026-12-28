@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "sent_today": 8,
+  "sent_today": 13,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -349,7 +349,7 @@
       "tp2": 464.32246857142854,
       "tp3": 468.91809142857136,
       "digits": 2,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 171
     },
     "USDCHF_H1": {
@@ -422,20 +422,6 @@
       "status": "OPEN",
       "message_id": 184
     },
-    "ETHUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "ETHUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 1545.3169714285716,
-      "sl": 1538.6102857142857,
-      "tp1": 1550.346985714286,
-      "tp2": 1556.047668571429,
-      "tp3": 1564.095691428572,
-      "digits": 2,
-      "status": "TP1_HIT",
-      "message_id": 185
-    },
     "XRPUSD_M5": {
       "chat_id": "-1005770996857",
       "symbol": "XRPUSD",
@@ -447,7 +433,7 @@
       "tp2": 0.7681925714285714,
       "tp3": 0.7720034285714286,
       "digits": 4,
-      "status": "TP1_HIT",
+      "status": "TP2_HIT",
       "message_id": 187
     },
     "ADAUSD_M5": {
@@ -505,13 +491,83 @@
       "digits": 2,
       "status": "OPEN",
       "message_id": 192
+    },
+    "USDCAD_H1": {
+      "chat_id": "-1005770996857",
+      "symbol": "USDCAD",
+      "tf": "H1",
+      "direction": "SELL",
+      "entry": 1.4354300498962402,
+      "sl": 1.4379271251814707,
+      "tp1": 1.4335572434323174,
+      "tp2": 1.4314347294398715,
+      "tp3": 1.428438239097595,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 196
+    },
+    "ETHUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "ETHUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 1562.8699428571429,
+      "sl": 1544.1180714285713,
+      "tp1": 1576.9338464285715,
+      "tp2": 1592.8729371428574,
+      "tp3": 1615.3751828571433,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 197
+    },
+    "GBPUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "GBPUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 1.2774437618255616,
+      "sl": 1.2769567847251893,
+      "tp1": 1.2778089946508409,
+      "tp2": 1.2782229251861574,
+      "tp3": 1.2788072977066043,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 198
+    },
+    "DOGEUSD_M15": {
+      "chat_id": "-1005770996857",
+      "symbol": "DOGEUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 0.04716468571428571,
+      "sl": 0.046768142857142855,
+      "tp1": 0.047462092857142854,
+      "tp2": 0.04779915428571428,
+      "tp3": 0.04827500571428571,
+      "digits": 4,
+      "status": "OPEN",
+      "message_id": 199
+    },
+    "XRPUSD_M15": {
+      "chat_id": "-1005770996857",
+      "symbol": "XRPUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 0.7668931428571429,
+      "sl": 0.7548435714285715,
+      "tp1": 0.7759303214285715,
+      "tp2": 0.7861724571428572,
+      "tp3": 0.800631942857143,
+      "digits": 4,
+      "status": "OPEN",
+      "message_id": 200
     }
   },
   "cooldowns": {
     "BTCUSD_M5": 1798362891,
     "BTCUSD_M15": 1798360798,
     "BTCUSD_H1": 1798360534,
-    "ETHUSD_M5": 1798485604,
+    "ETHUSD_M5": 1798493052,
     "SOLUSD_M5": 1798383636,
     "BNBUSD_H1": 1798360666,
     "ETHUSD_H1": 1798360533,
@@ -521,11 +577,11 @@
     "BNBUSD_M15": 1798362763,
     "ADAUSD_M5": 1798488334,
     "LTCUSD_M5": 1798363021,
-    "DOGEUSD_M15": 1798393794,
+    "DOGEUSD_M15": 1798493193,
     "DOGEUSD_M5": 1798393534,
     "SOLUSD_M15": 1798365448,
     "SOLUSD_H1": 1798365316,
-    "XRPUSD_M15": 1798395376,
+    "XRPUSD_M15": 1798493480,
     "XRPUSD_H1": 1798362762,
     "ADAUSD_M15": 1798395643,
     "LTCUSD_M15": 1798360269,
@@ -534,7 +590,7 @@
     "XAGUSD_M15": 1798472937,
     "XAGUSD_H1": 1798410063,
     "EURUSD_M15": 1798417215,
-    "GBPUSD_M5": 1798472654,
+    "GBPUSD_M5": 1798493052,
     "USDCAD_M5": 1798417654,
     "USDJPY_H1": 1798422374,
     "GBPJPY_M15": 1798422520,
@@ -553,10 +609,11 @@
     "XAGUSD_M5": 1798488334,
     "AUDUSD_M15": 1798485315,
     "NZDUSD_H1": 1798490543,
-    "XAUUSD_M5": 1798490683
+    "XAUUSD_M5": 1798490683,
+    "USDCAD_H1": 1798492907
   },
-  "sent_crypto_today": 3,
-  "sent_forex_today": 5,
+  "sent_crypto_today": 6,
+  "sent_forex_today": 7,
   "promo_date": "2026-12-29",
   "promo_hours_sent": [],
   "last_promo_idx": 3
