@@ -237,7 +237,7 @@
       "tp2": 207.54836199079242,
       "tp3": 207.8208853149414,
       "digits": 3,
-      "status": "TP1_HIT",
+      "status": "TP2_HIT",
       "message_id": 135
     },
     "EURJPY_M5": {
@@ -251,7 +251,7 @@
       "tp2": 173.80457413155696,
       "tp3": 174.08347036307205,
       "digits": 3,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 136
     },
     "USDCHF_M5": {
@@ -293,7 +293,7 @@
       "tp2": 174.07931236049112,
       "tp3": 174.68403462437226,
       "digits": 3,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 147
     },
     "USDCHF_M15": {
@@ -321,7 +321,7 @@
       "tp2": 162.50575088936944,
       "tp3": 162.71375234549387,
       "digits": 3,
-      "status": "TP1_HIT",
+      "status": "TP2_HIT",
       "message_id": 153
     }
   },
@@ -368,6 +368,8 @@
   "sent_crypto_today": 0,
   "sent_forex_today": 15,
   "promo_date": "2026-12-28",
-  "promo_hours_sent": [],
-  "last_promo_idx": 1
+  "promo_hours_sent": [
+    12
+  ],
+  "last_promo_idx": 2
 }
