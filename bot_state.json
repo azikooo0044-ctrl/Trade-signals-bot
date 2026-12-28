@@ -237,7 +237,7 @@
       "tp2": 207.54836199079242,
       "tp3": 207.8208853149414,
       "digits": 3,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 135
     },
     "EURJPY_M5": {
@@ -279,7 +279,7 @@
       "tp2": 162.7120704345703,
       "tp3": 163.18697241210938,
       "digits": 3,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 146
     },
     "EURJPY_M15": {
@@ -321,7 +321,7 @@
       "tp2": 162.50575088936944,
       "tp3": 162.71375234549387,
       "digits": 3,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 153
     }
   },
