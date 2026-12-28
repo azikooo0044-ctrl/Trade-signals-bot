@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "sent_today": 6,
+  "sent_today": 8,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -477,6 +477,34 @@
       "digits": 3,
       "status": "OPEN",
       "message_id": 190
+    },
+    "NZDUSD_H1": {
+      "chat_id": "-1005770996857",
+      "symbol": "NZDUSD",
+      "tf": "H1",
+      "direction": "BUY",
+      "entry": 0.5378657579421997,
+      "sl": 0.5363271670682089,
+      "tp1": 0.5390197010976928,
+      "tp2": 0.540327503340585,
+      "tp3": 0.5421738123893739,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 191
+    },
+    "XAUUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "XAUUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 3591.068861607143,
+      "sl": 3583.4114815848216,
+      "tp1": 3596.811896623884,
+      "tp2": 3603.320669642857,
+      "tp3": 3612.5095256696427,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 192
     }
   },
   "cooldowns": {
@@ -523,10 +551,12 @@
     "AUDUSD_M5": 1798472795,
     "NZDUSD_M5": 1798485460,
     "XAGUSD_M5": 1798488334,
-    "AUDUSD_M15": 1798485315
+    "AUDUSD_M15": 1798485315,
+    "NZDUSD_H1": 1798490543,
+    "XAUUSD_M5": 1798490683
   },
   "sent_crypto_today": 3,
-  "sent_forex_today": 3,
+  "sent_forex_today": 5,
   "promo_date": "2026-12-29",
   "promo_hours_sent": [],
   "last_promo_idx": 3
