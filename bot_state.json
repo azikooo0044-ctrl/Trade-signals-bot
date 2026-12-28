@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "sent_today": 20,
+  "sent_today": 25,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -365,6 +365,76 @@
       "digits": 5,
       "status": "OPEN",
       "message_id": 172
+    },
+    "GBPUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "GBPUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 1.2779071078981672,
+      "sl": 1.2768543796879905,
+      "tp1": 1.2786966540557998,
+      "tp2": 1.2795914730344498,
+      "tp3": 1.2808547468866618,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 174
+    },
+    "AUDUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "AUDUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 0.6507581901550293,
+      "sl": 0.6496631979942322,
+      "tp1": 0.6515794342756271,
+      "tp2": 0.6525101776123047,
+      "tp3": 0.6538241682052612,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 175
+    },
+    "XAGUSD_M15": {
+      "chat_id": "-1005770996857",
+      "symbol": "XAGUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 42.060001373291016,
+      "sl": 41.62053598676409,
+      "tp1": 42.38960041318621,
+      "tp2": 42.7631459917341,
+      "tp3": 43.290504455566406,
+      "digits": 3,
+      "status": "OPEN",
+      "message_id": 176
+    },
+    "NZDUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "NZDUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 0.5379525423049927,
+      "sl": 0.5373726376465389,
+      "tp1": 0.538387470798833,
+      "tp2": 0.5388803897585188,
+      "tp3": 0.5395762753486634,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 177
+    },
+    "XAGUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "XAGUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 42.064998626708984,
+      "sl": 41.80203745705741,
+      "tp1": 42.26221950394766,
+      "tp2": 42.4857364981515,
+      "tp3": 42.8012899017334,
+      "digits": 3,
+      "status": "OPEN",
+      "message_id": 178
     }
   },
   "cooldowns": {
@@ -391,10 +461,10 @@
     "LTCUSD_M15": 1798360269,
     "LTCUSD_H1": 1798365316,
     "DOGEUSD_H1": 1798375572,
-    "XAGUSD_M15": 1798409930,
+    "XAGUSD_M15": 1798472937,
     "XAGUSD_H1": 1798410063,
     "EURUSD_M15": 1798417215,
-    "GBPUSD_M5": 1798417216,
+    "GBPUSD_M5": 1798472654,
     "USDCAD_M5": 1798417654,
     "USDJPY_H1": 1798422374,
     "GBPJPY_M15": 1798422520,
@@ -407,10 +477,13 @@
     "USDCHF_M15": 1798430101,
     "USDJPY_M5": 1798447647,
     "GBPJPY_H1": 1798447782,
-    "USDCHF_H1": 1798469351
+    "USDCHF_H1": 1798469351,
+    "AUDUSD_M5": 1798472795,
+    "NZDUSD_M5": 1798473081,
+    "XAGUSD_M5": 1798473227
   },
   "sent_crypto_today": 1,
-  "sent_forex_today": 19,
+  "sent_forex_today": 24,
   "promo_date": "2026-12-28",
   "promo_hours_sent": [
     12,
