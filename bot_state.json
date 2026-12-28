@@ -393,20 +393,6 @@
       "digits": 3,
       "status": "OPEN",
       "message_id": 176
-    },
-    "XAGUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "XAGUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 42.064998626708984,
-      "sl": 41.80203745705741,
-      "tp1": 42.26221950394766,
-      "tp2": 42.4857364981515,
-      "tp3": 42.8012899017334,
-      "digits": 3,
-      "status": "OPEN",
-      "message_id": 178
     }
   },
   "cooldowns": {
