@@ -293,7 +293,7 @@
       "tp2": 208.79139962332587,
       "tp3": 209.54284903390067,
       "digits": 3,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 167
     },
     "USDJPY_M5": {
@@ -492,20 +492,6 @@
       "status": "TP1_HIT",
       "message_id": 201
     },
-    "EURUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "EURUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 1.067411676815578,
-      "sl": 1.0669593138354165,
-      "tp1": 1.067750949050699,
-      "tp2": 1.0681354575838362,
-      "tp3": 1.0686782931600298,
-      "digits": 5,
-      "status": "TP2_HIT",
-      "message_id": 202
-    },
     "ADAUSD_M15": {
       "chat_id": "-1005770996857",
       "symbol": "ADAUSD",
@@ -520,20 +506,6 @@
       "status": "TP2_HIT",
       "message_id": 203
     },
-    "GBPUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "GBPUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 1.2774654626846313,
-      "sl": 1.2766842007637025,
-      "tp1": 1.2780514091253279,
-      "tp2": 1.2787154817581174,
-      "tp3": 1.2796529960632321,
-      "digits": 5,
-      "status": "TP2_HIT",
-      "message_id": 207
-    },
     "GBPUSD_M15": {
       "chat_id": "-1005770996857",
       "symbol": "GBPUSD",
@@ -545,7 +517,7 @@
       "tp2": 1.279359286444528,
       "tp3": 1.2808390005656654,
       "digits": 5,
-      "status": "TP1_HIT",
+      "status": "TP2_HIT",
       "message_id": 210
     },
     "XAUUSD_M15": {
@@ -615,7 +587,7 @@
       "tp2": 174.06822910853793,
       "tp3": 174.396897277832,
       "digits": 3,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 257
     },
     "EURUSD_M15": {
@@ -629,7 +601,7 @@
       "tp2": 1.0702616194316321,
       "tp3": 1.0721035981178286,
       "digits": 5,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 260
     },
     "USDCAD_M5": {
