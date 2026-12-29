@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "sent_today": 30,
+  "date": "2026-12-30",
+  "sent_today": 0,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -633,12 +633,9 @@
     "EURJPY_H1": 1798537782,
     "GBPUSD_H1": 1798554713
   },
-  "sent_crypto_today": 9,
-  "sent_forex_today": 21,
-  "promo_date": "2026-12-29",
-  "promo_hours_sent": [
-    12,
-    19
-  ],
+  "sent_crypto_today": 0,
+  "sent_forex_today": 0,
+  "promo_date": "2026-12-30",
+  "promo_hours_sent": [],
   "last_promo_idx": 5
 }
