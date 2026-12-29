@@ -349,7 +349,7 @@
       "tp2": 0.8711100773130145,
       "tp3": 0.8758834987367904,
       "digits": 5,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 172
     },
     "AUDUSD_M5": {
@@ -587,7 +587,7 @@
       "tp2": 1.4422751105172296,
       "tp3": 1.4461666099684582,
       "digits": 5,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 261
     }
   },
