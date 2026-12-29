@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "sent_today": 29,
+  "sent_today": 30,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -226,20 +226,6 @@
       "status": "TP2_HIT",
       "message_id": 136
     },
-    "USDCHF_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "USDCHF",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 0.8633265648569379,
-      "sl": 0.861684303198542,
-      "tp1": 0.864558261100735,
-      "tp2": 0.8659541835103715,
-      "tp3": 0.8679248975004467,
-      "digits": 5,
-      "status": "TP2_HIT",
-      "message_id": 145
-    },
     "USDJPY_M15": {
       "chat_id": "-1005770996857",
       "symbol": "USDJPY",
@@ -422,20 +408,6 @@
       "status": "TP2_HIT",
       "message_id": 189
     },
-    "NZDUSD_H1": {
-      "chat_id": "-1005770996857",
-      "symbol": "NZDUSD",
-      "tf": "H1",
-      "direction": "BUY",
-      "entry": 0.5378657579421997,
-      "sl": 0.5363271670682089,
-      "tp1": 0.5390197010976928,
-      "tp2": 0.540327503340585,
-      "tp3": 0.5421738123893739,
-      "digits": 5,
-      "status": "OPEN",
-      "message_id": 191
-    },
     "ETHUSD_M5": {
       "chat_id": "-1005770996857",
       "symbol": "ETHUSD",
@@ -589,6 +561,20 @@
       "digits": 5,
       "status": "TP1_HIT",
       "message_id": 261
+    },
+    "USDCHF_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "USDCHF",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 0.8681386028017316,
+      "sl": 0.8669237004859107,
+      "tp1": 0.8690497795385973,
+      "tp2": 0.870082446507045,
+      "tp3": 0.8715403292860301,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 284
     }
   },
   "cooldowns": {
@@ -625,7 +611,7 @@
     "USDCAD_M15": 1798422661,
     "GBPJPY_M5": 1798447513,
     "EURJPY_M5": 1798422946,
-    "USDCHF_M5": 1798426066,
+    "USDCHF_M5": 1798567957,
     "USDJPY_M15": 1798426066,
     "EURJPY_M15": 1798429968,
     "USDCHF_M15": 1798430101,
@@ -648,7 +634,7 @@
     "GBPUSD_H1": 1798554713
   },
   "sent_crypto_today": 9,
-  "sent_forex_today": 20,
+  "sent_forex_today": 21,
   "promo_date": "2026-12-29",
   "promo_hours_sent": [
     12,
