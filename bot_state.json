@@ -279,7 +279,7 @@
       "tp2": 0.8691681863239833,
       "tp3": 0.872980769259589,
       "digits": 5,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 148
     },
     "GBPJPY_M5": {
@@ -435,20 +435,6 @@
       "digits": 5,
       "status": "OPEN",
       "message_id": 191
-    },
-    "USDCAD_H1": {
-      "chat_id": "-1005770996857",
-      "symbol": "USDCAD",
-      "tf": "H1",
-      "direction": "SELL",
-      "entry": 1.4354300498962402,
-      "sl": 1.4379271251814707,
-      "tp1": 1.4335572434323174,
-      "tp2": 1.4314347294398715,
-      "tp3": 1.428438239097595,
-      "digits": 5,
-      "status": "OPEN",
-      "message_id": 196
     },
     "ETHUSD_M5": {
       "chat_id": "-1005770996857",
