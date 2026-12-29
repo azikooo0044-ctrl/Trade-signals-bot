@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "sent_today": 24,
+  "sent_today": 26,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -169,20 +169,6 @@
       "digits": 3,
       "status": "OPEN",
       "message_id": 114
-    },
-    "USDCAD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "USDCAD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 1.4342800378799438,
-      "sl": 1.433174444947924,
-      "tp1": 1.4351092325789587,
-      "tp2": 1.4360489865711756,
-      "tp3": 1.4373756980895993,
-      "digits": 5,
-      "status": "TP2_HIT",
-      "message_id": 123
     },
     "USDJPY_H1": {
       "chat_id": "-1005770996857",
@@ -492,20 +478,6 @@
       "status": "TP1_HIT",
       "message_id": 199
     },
-    "XRPUSD_M15": {
-      "chat_id": "-1005770996857",
-      "symbol": "XRPUSD",
-      "tf": "M15",
-      "direction": "BUY",
-      "entry": 0.7668931428571429,
-      "sl": 0.7548435714285715,
-      "tp1": 0.7759303214285715,
-      "tp2": 0.7861724571428572,
-      "tp3": 0.800631942857143,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 200
-    },
     "NZDUSD_M15": {
       "chat_id": "-1005770996857",
       "symbol": "NZDUSD",
@@ -531,7 +503,7 @@
       "tp2": 1.0681354575838362,
       "tp3": 1.0686782931600298,
       "digits": 5,
-      "status": "TP1_HIT",
+      "status": "TP2_HIT",
       "message_id": 202
     },
     "ADAUSD_M15": {
@@ -645,6 +617,34 @@
       "digits": 3,
       "status": "OPEN",
       "message_id": 257
+    },
+    "EURUSD_M15": {
+      "chat_id": "-1005770996857",
+      "symbol": "EURUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 1.0678056478500366,
+      "sl": 1.0662706656115395,
+      "tp1": 1.0689568845289095,
+      "tp2": 1.0702616194316321,
+      "tp3": 1.0721035981178286,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 260
+    },
+    "USDCAD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "USDCAD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 1.437086444582258,
+      "sl": 1.4338435283729007,
+      "tp1": 1.4395186317392759,
+      "tp2": 1.4422751105172296,
+      "tp3": 1.4461666099684582,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 261
     }
   },
   "cooldowns": {
@@ -673,9 +673,9 @@
     "DOGEUSD_H1": 1798375572,
     "XAGUSD_M15": 1798472937,
     "XAGUSD_H1": 1798410063,
-    "EURUSD_M15": 1798417215,
+    "EURUSD_M15": 1798541461,
     "GBPUSD_M5": 1798501091,
-    "USDCAD_M5": 1798417654,
+    "USDCAD_M5": 1798541462,
     "USDJPY_H1": 1798422374,
     "GBPJPY_M15": 1798422520,
     "USDCAD_M15": 1798422661,
@@ -703,7 +703,7 @@
     "EURJPY_H1": 1798537782
   },
   "sent_crypto_today": 9,
-  "sent_forex_today": 15,
+  "sent_forex_today": 17,
   "promo_date": "2026-12-29",
   "promo_hours_sent": [
     12
