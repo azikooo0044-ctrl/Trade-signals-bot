@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "sent_today": 20,
+  "sent_today": 21,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -391,7 +391,7 @@
       "tp2": 42.7631459917341,
       "tp3": 43.290504455566406,
       "digits": 3,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 176
     },
     "AUDUSD_M15": {
@@ -433,7 +433,7 @@
       "tp2": 0.12436205714285714,
       "tp3": 0.12543674285714285,
       "digits": 4,
-      "status": "OPEN",
+      "status": "TP2_HIT",
       "message_id": 189
     },
     "XAGUSD_M5": {
@@ -447,7 +447,7 @@
       "tp2": 42.29664739554269,
       "tp3": 42.52346287972587,
       "digits": 3,
-      "status": "TP1_HIT",
+      "status": "TP2_HIT",
       "message_id": 190
     },
     "NZDUSD_H1": {
@@ -573,7 +573,7 @@
       "tp2": 0.12489142857142857,
       "tp3": 0.12643857142857143,
       "digits": 4,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 203
     },
     "GBPUSD_M5": {
@@ -587,7 +587,7 @@
       "tp2": 1.2787154817581174,
       "tp3": 1.2796529960632321,
       "digits": 5,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 207
     },
     "GBPUSD_M15": {
@@ -631,6 +631,20 @@
       "digits": 2,
       "status": "OPEN",
       "message_id": 216
+    },
+    "BNBUSD_H1": {
+      "chat_id": "-1005770996857",
+      "symbol": "BNBUSD",
+      "tf": "H1",
+      "direction": "BUY",
+      "entry": 462.1474857142857,
+      "sl": 450.7276428571429,
+      "tp1": 470.71236785714285,
+      "tp2": 480.41923428571425,
+      "tp3": 494.1230457142857,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 224
     }
   },
   "cooldowns": {
@@ -639,7 +653,7 @@
     "BTCUSD_H1": 1798360534,
     "ETHUSD_M5": 1798493052,
     "SOLUSD_M5": 1798383636,
-    "BNBUSD_H1": 1798360666,
+    "BNBUSD_H1": 1798513383,
     "ETHUSD_H1": 1798360533,
     "XRPUSD_M5": 1798501370,
     "BNBUSD_M5": 1798466186,
@@ -686,7 +700,7 @@
     "GBPUSD_M15": 1798501233,
     "XAUUSD_M15": 1798504279
   },
-  "sent_crypto_today": 8,
+  "sent_crypto_today": 9,
   "sent_forex_today": 12,
   "promo_date": "2026-12-29",
   "promo_hours_sent": [],
