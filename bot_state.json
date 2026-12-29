@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "sent_today": 22,
+  "sent_today": 23,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -391,7 +391,7 @@
       "tp2": 42.7631459917341,
       "tp3": 43.290504455566406,
       "digits": 3,
-      "status": "TP1_HIT",
+      "status": "TP2_HIT",
       "message_id": 176
     },
     "AUDUSD_M15": {
@@ -449,20 +449,6 @@
       "digits": 5,
       "status": "OPEN",
       "message_id": 191
-    },
-    "XAUUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "XAUUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 3591.068861607143,
-      "sl": 3583.4114815848216,
-      "tp1": 3596.811896623884,
-      "tp2": 3603.320669642857,
-      "tp3": 3612.5095256696427,
-      "digits": 2,
-      "status": "TP2_HIT",
-      "message_id": 192
     },
     "USDCAD_H1": {
       "chat_id": "-1005770996857",
@@ -590,20 +576,6 @@
       "status": "OPEN",
       "message_id": 210
     },
-    "XRPUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "XRPUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 0.7719582857142857,
-      "sl": 0.7641921428571429,
-      "tp1": 0.7777828928571429,
-      "tp2": 0.7843841142857142,
-      "tp3": 0.7937034857142856,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 212
-    },
     "XAUUSD_M15": {
       "chat_id": "-1005770996857",
       "symbol": "XAUUSD",
@@ -615,7 +587,7 @@
       "tp2": 3632.357371308036,
       "tp3": 3658.1852598404016,
       "digits": 2,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 216
     },
     "BNBUSD_H1": {
@@ -645,6 +617,20 @@
       "digits": 3,
       "status": "OPEN",
       "message_id": 228
+    },
+    "AUDUSD_H1": {
+      "chat_id": "-1005770996857",
+      "symbol": "AUDUSD",
+      "tf": "H1",
+      "direction": "BUY",
+      "entry": 0.6515952392986842,
+      "sl": 0.6489825849022184,
+      "tp1": 0.6535547300960336,
+      "tp2": 0.6557754863330296,
+      "tp3": 0.6589106716087886,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 238
     }
   },
   "cooldowns": {
@@ -698,11 +684,14 @@
     "NZDUSD_M15": 1798496030,
     "EURUSD_M5": 1798498453,
     "GBPUSD_M15": 1798501233,
-    "XAUUSD_M15": 1798504279
+    "XAUUSD_M15": 1798504279,
+    "AUDUSD_H1": 1798530626
   },
   "sent_crypto_today": 9,
-  "sent_forex_today": 13,
+  "sent_forex_today": 14,
   "promo_date": "2026-12-29",
-  "promo_hours_sent": [],
-  "last_promo_idx": 3
+  "promo_hours_sent": [
+    12
+  ],
+  "last_promo_idx": 4
 }
