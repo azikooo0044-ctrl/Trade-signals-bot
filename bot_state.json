@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "sent_today": 21,
+  "sent_today": 22,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -436,20 +436,6 @@
       "status": "TP2_HIT",
       "message_id": 189
     },
-    "XAGUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "XAGUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 41.99422674996512,
-      "sl": 41.80521384647914,
-      "tp1": 42.13598642757961,
-      "tp2": 42.29664739554269,
-      "tp3": 42.52346287972587,
-      "digits": 3,
-      "status": "TP2_HIT",
-      "message_id": 190
-    },
     "NZDUSD_H1": {
       "chat_id": "-1005770996857",
       "symbol": "NZDUSD",
@@ -503,7 +489,7 @@
       "tp2": 1592.8729371428574,
       "tp3": 1615.3751828571433,
       "digits": 2,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 197
     },
     "DOGEUSD_M15": {
@@ -573,7 +559,7 @@
       "tp2": 0.12489142857142857,
       "tp3": 0.12643857142857143,
       "digits": 4,
-      "status": "TP1_HIT",
+      "status": "TP2_HIT",
       "message_id": 203
     },
     "GBPUSD_M5": {
@@ -645,6 +631,20 @@
       "digits": 2,
       "status": "OPEN",
       "message_id": 224
+    },
+    "XAGUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "XAGUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 42.60982788085938,
+      "sl": 42.08171482086182,
+      "tp1": 43.005912675857545,
+      "tp2": 43.45480877685547,
+      "tp3": 44.08854444885254,
+      "digits": 3,
+      "status": "OPEN",
+      "message_id": 228
     }
   },
   "cooldowns": {
@@ -690,7 +690,7 @@
     "USDCHF_H1": 1798469351,
     "AUDUSD_M5": 1798472795,
     "NZDUSD_M5": 1798485460,
-    "XAGUSD_M5": 1798488334,
+    "XAGUSD_M5": 1798520497,
     "AUDUSD_M15": 1798485315,
     "NZDUSD_H1": 1798490543,
     "XAUUSD_M5": 1798490683,
@@ -701,7 +701,7 @@
     "XAUUSD_M15": 1798504279
   },
   "sent_crypto_today": 9,
-  "sent_forex_today": 12,
+  "sent_forex_today": 13,
   "promo_date": "2026-12-29",
   "promo_hours_sent": [],
   "last_promo_idx": 3
