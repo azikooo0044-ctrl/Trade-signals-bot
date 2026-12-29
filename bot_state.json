@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "sent_today": 23,
+  "sent_today": 24,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -209,7 +209,7 @@
       "tp2": 209.1063876953125,
       "tp3": 210.58267993164063,
       "digits": 3,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 132
     },
     "USDCAD_M15": {
@@ -377,7 +377,7 @@
       "tp2": 0.6525101776123047,
       "tp3": 0.6538241682052612,
       "digits": 5,
-      "status": "TP1_HIT",
+      "status": "TP2_HIT",
       "message_id": 175
     },
     "XAGUSD_M15": {
@@ -419,7 +419,7 @@
       "tp2": 0.539216547693525,
       "tp3": 0.5401853554589406,
       "digits": 5,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 184
     },
     "ADAUSD_M5": {
@@ -559,7 +559,7 @@
       "tp2": 1.2787154817581174,
       "tp3": 1.2796529960632321,
       "digits": 5,
-      "status": "TP1_HIT",
+      "status": "TP2_HIT",
       "message_id": 207
     },
     "GBPUSD_M15": {
@@ -573,7 +573,7 @@
       "tp2": 1.279359286444528,
       "tp3": 1.2808390005656654,
       "digits": 5,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 210
     },
     "XAUUSD_M15": {
@@ -631,6 +631,20 @@
       "digits": 5,
       "status": "OPEN",
       "message_id": 238
+    },
+    "EURJPY_H1": {
+      "chat_id": "-1005770996857",
+      "symbol": "EURJPY",
+      "tf": "H1",
+      "direction": "BUY",
+      "entry": 173.6300048828125,
+      "sl": 173.3561147417341,
+      "tp1": 173.8354224886213,
+      "tp2": 174.06822910853793,
+      "tp3": 174.396897277832,
+      "digits": 3,
+      "status": "OPEN",
+      "message_id": 257
     }
   },
   "cooldowns": {
@@ -685,10 +699,11 @@
     "EURUSD_M5": 1798498453,
     "GBPUSD_M15": 1798501233,
     "XAUUSD_M15": 1798504279,
-    "AUDUSD_H1": 1798530626
+    "AUDUSD_H1": 1798530626,
+    "EURJPY_H1": 1798537782
   },
   "sent_crypto_today": 9,
-  "sent_forex_today": 14,
+  "sent_forex_today": 15,
   "promo_date": "2026-12-29",
   "promo_hours_sent": [
     12
