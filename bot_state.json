@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "sent_today": 1,
+  "sent_today": 2,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -587,8 +587,22 @@
       "tp2": 1.274250949859619,
       "tp3": 1.2751020855903623,
       "digits": 5,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 286
+    },
+    "XRPUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "XRPUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 0.7499634285714285,
+      "sl": 0.7447907142857143,
+      "tp1": 0.7538429642857142,
+      "tp2": 0.7582397714285712,
+      "tp3": 0.7644470285714282,
+      "digits": 4,
+      "status": "OPEN",
+      "message_id": 288
     }
   },
   "cooldowns": {
@@ -599,7 +613,7 @@
     "SOLUSD_M5": 1798383636,
     "BNBUSD_H1": 1798513383,
     "ETHUSD_H1": 1798360533,
-    "XRPUSD_M5": 1798501370,
+    "XRPUSD_M5": 1798582080,
     "BNBUSD_M5": 1798466186,
     "ETHUSD_M15": 1798360667,
     "BNBUSD_M15": 1798362763,
@@ -647,7 +661,7 @@
     "EURJPY_H1": 1798537782,
     "GBPUSD_H1": 1798554713
   },
-  "sent_crypto_today": 0,
+  "sent_crypto_today": 1,
   "sent_forex_today": 1,
   "promo_date": "2026-12-30",
   "promo_hours_sent": [],
