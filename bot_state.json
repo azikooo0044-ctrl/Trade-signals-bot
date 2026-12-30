@@ -632,20 +632,6 @@
       "status": "OPEN",
       "message_id": 297
     },
-    "EURUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "EURUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 1.0630019610268728,
-      "sl": 1.0625524171761105,
-      "tp1": 1.0633391189149446,
-      "tp2": 1.0637212311880926,
-      "tp3": 1.0642606838090074,
-      "digits": 5,
-      "status": "OPEN",
-      "message_id": 298
-    },
     "XAGUSD_M5": {
       "chat_id": "-1005770996857",
       "symbol": "XAGUSD",
