@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "sent_today": 2,
+  "sent_today": 3,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -603,6 +603,20 @@
       "digits": 4,
       "status": "OPEN",
       "message_id": 288
+    },
+    "USDCAD_H1": {
+      "chat_id": "-1005770996857",
+      "symbol": "USDCAD",
+      "tf": "H1",
+      "direction": "BUY",
+      "entry": 1.440009731565203,
+      "sl": 1.4336403855255673,
+      "tp1": 1.4447867410949298,
+      "tp2": 1.45020068522862,
+      "tp3": 1.457843900476183,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 289
     }
   },
   "cooldowns": {
@@ -652,7 +666,7 @@
     "AUDUSD_M15": 1798485315,
     "NZDUSD_H1": 1798490543,
     "XAUUSD_M5": 1798490683,
-    "USDCAD_H1": 1798492907,
+    "USDCAD_H1": 1798593522,
     "NZDUSD_M15": 1798496030,
     "EURUSD_M5": 1798554571,
     "GBPUSD_M15": 1798501233,
@@ -662,7 +676,7 @@
     "GBPUSD_H1": 1798554713
   },
   "sent_crypto_today": 1,
-  "sent_forex_today": 1,
+  "sent_forex_today": 2,
   "promo_date": "2026-12-30",
   "promo_hours_sent": [],
   "last_promo_idx": 5
