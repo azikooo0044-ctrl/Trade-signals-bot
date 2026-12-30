@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "sent_today": 13,
+  "sent_today": 15,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -267,20 +267,6 @@
       "digits": 3,
       "status": "TP1_HIT",
       "message_id": 167
-    },
-    "USDJPY_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "USDJPY",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 162.85934186662948,
-      "sl": 162.39263098580497,
-      "tp1": 163.20937502724786,
-      "tp2": 163.6060792759487,
-      "tp3": 164.1661323329381,
-      "digits": 3,
-      "status": "OPEN",
-      "message_id": 168
     },
     "GBPJPY_H1": {
       "chat_id": "-1005770996857",
@@ -645,6 +631,34 @@
       "digits": 4,
       "status": "OPEN",
       "message_id": 316
+    },
+    "XAGUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "XAGUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 41.385113372802735,
+      "sl": 40.7126070022583,
+      "tp1": 41.88949315071106,
+      "tp2": 42.46112356567383,
+      "tp3": 43.26813121032715,
+      "digits": 3,
+      "status": "OPEN",
+      "message_id": 318
+    },
+    "XAUUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "XAUUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 3555.051635169643,
+      "sl": 3524.0526804402903,
+      "tp1": 3578.300851216657,
+      "tp2": 3604.649962736607,
+      "tp3": 3641.84870841183,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 319
     }
   },
   "cooldowns": {
@@ -690,10 +704,10 @@
     "USDCHF_H1": 1798469351,
     "AUDUSD_M5": 1798472795,
     "NZDUSD_M5": 1798485460,
-    "XAGUSD_M5": 1798612237,
+    "XAGUSD_M5": 1798643000,
     "AUDUSD_M15": 1798485315,
     "NZDUSD_H1": 1798490543,
-    "XAUUSD_M5": 1798608576,
+    "XAUUSD_M5": 1798643001,
     "USDCAD_H1": 1798593522,
     "NZDUSD_M15": 1798496030,
     "EURUSD_M5": 1798611674,
@@ -705,7 +719,7 @@
     "ADAUSD_H1": 1798640158
   },
   "sent_crypto_today": 6,
-  "sent_forex_today": 7,
+  "sent_forex_today": 9,
   "promo_date": "2026-12-30",
   "promo_hours_sent": [
     12,
