@@ -615,7 +615,7 @@
       "tp2": 1.444546640259879,
       "tp3": 1.4466066217422484,
       "digits": 5,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 296
     },
     "XRPUSD_M15": {
@@ -631,20 +631,6 @@
       "digits": 4,
       "status": "OPEN",
       "message_id": 297
-    },
-    "XAGUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "XAGUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 41.74280048915318,
-      "sl": 41.294499724251885,
-      "tp1": 42.07902606282916,
-      "tp2": 42.46008171299526,
-      "tp3": 42.99804263087682,
-      "digits": 3,
-      "status": "OPEN",
-      "message_id": 299
     },
     "USDCHF_M5": {
       "chat_id": "-1005770996857",
