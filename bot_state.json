@@ -198,20 +198,6 @@
       "status": "TP1_HIT",
       "message_id": 132
     },
-    "USDCAD_M15": {
-      "chat_id": "-1005770996857",
-      "symbol": "USDCAD",
-      "tf": "M15",
-      "direction": "BUY",
-      "entry": 1.4351937246322632,
-      "sl": 1.432859766483307,
-      "tp1": 1.4369441932439804,
-      "tp2": 1.4389280576705934,
-      "tp3": 1.4417288074493408,
-      "digits": 5,
-      "status": "TP2_HIT",
-      "message_id": 134
-    },
     "EURJPY_M5": {
       "chat_id": "-1005770996857",
       "symbol": "EURJPY",
