@@ -576,20 +576,6 @@
       "status": "OPEN",
       "message_id": 289
     },
-    "XAUUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "XAUUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 3558.513343919643,
-      "sl": 3540.3008247371654,
-      "tp1": 3572.172733306501,
-      "tp2": 3587.653374611607,
-      "tp3": 3609.50839763058,
-      "digits": 2,
-      "status": "OPEN",
-      "message_id": 294
-    },
     "ETHUSD_H1": {
       "chat_id": "-1005770996857",
       "symbol": "ETHUSD",
