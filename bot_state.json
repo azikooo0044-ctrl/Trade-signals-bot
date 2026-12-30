@@ -618,20 +618,6 @@
       "status": "OPEN",
       "message_id": 312
     },
-    "ADAUSD_M15": {
-      "chat_id": "-1005770996857",
-      "symbol": "ADAUSD",
-      "tf": "M15",
-      "direction": "BUY",
-      "entry": 0.1263422857142857,
-      "sl": 0.12425214285714285,
-      "tp1": 0.12790989285714285,
-      "tp2": 0.1296865142857143,
-      "tp3": 0.13219468571428572,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 316
-    },
     "XAGUSD_M5": {
       "chat_id": "-1005770996857",
       "symbol": "XAGUSD",
@@ -659,20 +645,6 @@
       "digits": 2,
       "status": "OPEN",
       "message_id": 319
-    },
-    "EURUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "EURUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 1.0620292002814156,
-      "sl": 1.0610214522906711,
-      "tp1": 1.062785011274474,
-      "tp2": 1.0636415970666067,
-      "tp3": 1.0648508946555,
-      "digits": 5,
-      "status": "OPEN",
-      "message_id": 320
     }
   },
   "cooldowns": {
