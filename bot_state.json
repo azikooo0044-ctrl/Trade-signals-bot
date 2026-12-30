@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "sent_today": 10,
+  "sent_today": 13,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -380,20 +380,6 @@
       "status": "TP1_HIT",
       "message_id": 184
     },
-    "ADAUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "ADAUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 0.12292914285714286,
-      "sl": 0.12203357142857144,
-      "tp1": 0.12360082142857143,
-      "tp2": 0.12436205714285714,
-      "tp3": 0.12543674285714285,
-      "digits": 4,
-      "status": "TP2_HIT",
-      "message_id": 189
-    },
     "ETHUSD_M5": {
       "chat_id": "-1005770996857",
       "symbol": "ETHUSD",
@@ -405,7 +391,7 @@
       "tp2": 1592.8729371428574,
       "tp3": 1615.3751828571433,
       "digits": 2,
-      "status": "TP1_HIT",
+      "status": "TP2_HIT",
       "message_id": 197
     },
     "DOGEUSD_M15": {
@@ -435,20 +421,6 @@
       "digits": 5,
       "status": "TP1_HIT",
       "message_id": 201
-    },
-    "ADAUSD_M15": {
-      "chat_id": "-1005770996857",
-      "symbol": "ADAUSD",
-      "tf": "M15",
-      "direction": "BUY",
-      "entry": 0.12282857142857143,
-      "sl": 0.12153928571428571,
-      "tp1": 0.12379553571428571,
-      "tp2": 0.12489142857142857,
-      "tp3": 0.12643857142857143,
-      "digits": 4,
-      "status": "TP2_HIT",
-      "message_id": 203
     },
     "GBPUSD_M15": {
       "chat_id": "-1005770996857",
@@ -631,6 +603,48 @@
       "digits": 5,
       "status": "TP1_HIT",
       "message_id": 302
+    },
+    "ADAUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "ADAUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 0.12552,
+      "sl": 0.12472499999999999,
+      "tp1": 0.12611624999999999,
+      "tp2": 0.126792,
+      "tp3": 0.127746,
+      "digits": 4,
+      "status": "TP1_HIT",
+      "message_id": 311
+    },
+    "ADAUSD_H1": {
+      "chat_id": "-1005770996857",
+      "symbol": "ADAUSD",
+      "tf": "H1",
+      "direction": "BUY",
+      "entry": 0.12565257142857142,
+      "sl": 0.12077428571428571,
+      "tp1": 0.1293112857142857,
+      "tp2": 0.13345782857142854,
+      "tp3": 0.1393117714285714,
+      "digits": 4,
+      "status": "OPEN",
+      "message_id": 312
+    },
+    "ADAUSD_M15": {
+      "chat_id": "-1005770996857",
+      "symbol": "ADAUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 0.1263422857142857,
+      "sl": 0.12425214285714285,
+      "tp1": 0.12790989285714285,
+      "tp2": 0.1296865142857143,
+      "tp3": 0.13219468571428572,
+      "digits": 4,
+      "status": "OPEN",
+      "message_id": 316
     }
   },
   "cooldowns": {
@@ -645,7 +659,7 @@
     "BNBUSD_M5": 1798466186,
     "ETHUSD_M15": 1798360667,
     "BNBUSD_M15": 1798362763,
-    "ADAUSD_M5": 1798488334,
+    "ADAUSD_M5": 1798640020,
     "LTCUSD_M5": 1798363021,
     "DOGEUSD_M15": 1798493193,
     "DOGEUSD_M5": 1798393534,
@@ -653,7 +667,7 @@
     "SOLUSD_H1": 1798365316,
     "XRPUSD_M15": 1798608994,
     "XRPUSD_H1": 1798362762,
-    "ADAUSD_M15": 1798498595,
+    "ADAUSD_M15": 1798640434,
     "LTCUSD_M15": 1798360269,
     "LTCUSD_H1": 1798365316,
     "DOGEUSD_H1": 1798375572,
@@ -687,13 +701,15 @@
     "XAUUSD_M15": 1798504279,
     "AUDUSD_H1": 1798530626,
     "EURJPY_H1": 1798537782,
-    "GBPUSD_H1": 1798554713
+    "GBPUSD_H1": 1798554713,
+    "ADAUSD_H1": 1798640158
   },
-  "sent_crypto_today": 3,
+  "sent_crypto_today": 6,
   "sent_forex_today": 7,
   "promo_date": "2026-12-30",
   "promo_hours_sent": [
-    12
+    12,
+    19
   ],
-  "last_promo_idx": 6
+  "last_promo_idx": 7
 }
