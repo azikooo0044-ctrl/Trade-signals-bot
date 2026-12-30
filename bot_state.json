@@ -156,20 +156,6 @@
       "status": "TP1_HIT",
       "message_id": 96
     },
-    "XAGUSD_H1": {
-      "chat_id": "-1005770996857",
-      "symbol": "XAGUSD",
-      "tf": "H1",
-      "direction": "BUY",
-      "entry": 42.72115546090262,
-      "sl": 40.75670710972377,
-      "tp1": 44.19449172428676,
-      "tp2": 45.864272822788784,
-      "tp3": 48.22161084420341,
-      "digits": 3,
-      "status": "OPEN",
-      "message_id": 114
-    },
     "USDJPY_H1": {
       "chat_id": "-1005770996857",
       "symbol": "USDJPY",
@@ -562,20 +548,6 @@
       "status": "TP1_HIT",
       "message_id": 296
     },
-    "XRPUSD_M15": {
-      "chat_id": "-1005770996857",
-      "symbol": "XRPUSD",
-      "tf": "M15",
-      "direction": "BUY",
-      "entry": 0.7569257142857143,
-      "sl": 0.7445928571428572,
-      "tp1": 0.7661753571428571,
-      "tp2": 0.7766582857142857,
-      "tp3": 0.7914577142857143,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 297
-    },
     "USDCHF_M5": {
       "chat_id": "-1005770996857",
       "symbol": "USDCHF",
@@ -617,34 +589,6 @@
       "digits": 4,
       "status": "OPEN",
       "message_id": 312
-    },
-    "XAGUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "XAGUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 41.385113372802735,
-      "sl": 40.7126070022583,
-      "tp1": 41.88949315071106,
-      "tp2": 42.46112356567383,
-      "tp3": 43.26813121032715,
-      "digits": 3,
-      "status": "OPEN",
-      "message_id": 318
-    },
-    "XAUUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "XAUUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 3555.051635169643,
-      "sl": 3524.0526804402903,
-      "tp1": 3578.300851216657,
-      "tp2": 3604.649962736607,
-      "tp3": 3641.84870841183,
-      "digits": 2,
-      "status": "OPEN",
-      "message_id": 319
     }
   },
   "cooldowns": {
