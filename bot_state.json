@@ -562,20 +562,6 @@
       "status": "TP1_HIT",
       "message_id": 261
     },
-    "USDCHF_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "USDCHF",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 0.8681386028017316,
-      "sl": 0.8669237004859107,
-      "tp1": 0.8690497795385973,
-      "tp2": 0.870082446507045,
-      "tp3": 0.8715403292860301,
-      "digits": 5,
-      "status": "OPEN",
-      "message_id": 284
-    },
     "GBPUSD_M5": {
       "chat_id": "-1005770996857",
       "symbol": "GBPUSD",
