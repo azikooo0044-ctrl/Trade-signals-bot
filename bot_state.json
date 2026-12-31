@@ -212,20 +212,6 @@
       "status": "TP2_HIT",
       "message_id": 175
     },
-    "XAGUSD_M15": {
-      "chat_id": "-1005770996857",
-      "symbol": "XAGUSD",
-      "tf": "M15",
-      "direction": "BUY",
-      "entry": 42.060001373291016,
-      "sl": 41.62053598676409,
-      "tp1": 42.38960041318621,
-      "tp2": 42.7631459917341,
-      "tp3": 43.290504455566406,
-      "digits": 3,
-      "status": "TP2_HIT",
-      "message_id": 176
-    },
     "AUDUSD_M15": {
       "chat_id": "-1005770996857",
       "symbol": "AUDUSD",
@@ -631,20 +617,6 @@
       "digits": 5,
       "status": "OPEN",
       "message_id": 374
-    },
-    "SOLUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "SOLUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 62.62725714285715,
-      "sl": 62.16242857142857,
-      "tp1": 62.97587857142858,
-      "tp2": 63.37098285714287,
-      "tp3": 63.92877714285716,
-      "digits": 2,
-      "status": "OPEN",
-      "message_id": 378
     },
     "XAGUSD_H1": {
       "chat_id": "-1005770996857",
