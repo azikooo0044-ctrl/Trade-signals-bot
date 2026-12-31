@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "sent_today": 7,
+  "sent_today": 9,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -195,7 +195,7 @@
       "tp2": 0.8691681863239833,
       "tp3": 0.872980769259589,
       "digits": 5,
-      "status": "TP1_HIT",
+      "status": "TP2_HIT",
       "message_id": 148
     },
     "GBPJPY_M5": {
@@ -575,6 +575,34 @@
       "digits": 2,
       "status": "OPEN",
       "message_id": 355
+    },
+    "ETHUSD_M15": {
+      "chat_id": "-1005770996857",
+      "symbol": "ETHUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 1636.8710285714285,
+      "sl": 1552.3422142857144,
+      "tp1": 1700.267639285714,
+      "tp2": 1772.1171314285712,
+      "tp3": 1873.551708571428,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 357
+    },
+    "LTCUSD_H1": {
+      "chat_id": "-1005770996857",
+      "symbol": "LTCUSD",
+      "tf": "H1",
+      "direction": "BUY",
+      "entry": 40.80925714285714,
+      "sl": 38.937428571428576,
+      "tp1": 42.21312857142857,
+      "tp2": 43.80418285714285,
+      "tp3": 46.05037714285712,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 358
     }
   },
   "cooldowns": {
@@ -587,7 +615,7 @@
     "ETHUSD_H1": 1798608576,
     "XRPUSD_M5": 1798582080,
     "BNBUSD_M5": 1798678883,
-    "ETHUSD_M15": 1798360667,
+    "ETHUSD_M15": 1798682465,
     "BNBUSD_M15": 1798362763,
     "ADAUSD_M5": 1798678736,
     "LTCUSD_M5": 1798363021,
@@ -599,7 +627,7 @@
     "XRPUSD_H1": 1798362762,
     "ADAUSD_M15": 1798670153,
     "LTCUSD_M15": 1798360269,
-    "LTCUSD_H1": 1798365316,
+    "LTCUSD_H1": 1798682600,
     "DOGEUSD_H1": 1798375572,
     "XAGUSD_M15": 1798472937,
     "XAGUSD_H1": 1798410063,
@@ -634,7 +662,7 @@
     "GBPUSD_H1": 1798554713,
     "ADAUSD_H1": 1798640158
   },
-  "sent_crypto_today": 7,
+  "sent_crypto_today": 9,
   "sent_forex_today": 0,
   "promo_date": "2026-12-31",
   "promo_hours_sent": [],
