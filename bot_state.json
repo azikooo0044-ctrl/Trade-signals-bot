@@ -310,20 +310,6 @@
       "status": "TP1_HIT",
       "message_id": 260
     },
-    "USDCAD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "USDCAD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 1.437086444582258,
-      "sl": 1.4338435283729007,
-      "tp1": 1.4395186317392759,
-      "tp2": 1.4422751105172296,
-      "tp3": 1.4461666099684582,
-      "digits": 5,
-      "status": "TP2_HIT",
-      "message_id": 261
-    },
     "GBPUSD_M5": {
       "chat_id": "-1005770996857",
       "symbol": "GBPUSD",
