@@ -618,20 +618,6 @@
       "status": "OPEN",
       "message_id": 361
     },
-    "XRPUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "XRPUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 0.7695582857142858,
-      "sl": 0.7649921428571428,
-      "tp1": 0.772982892857143,
-      "tp2": 0.7768641142857144,
-      "tp3": 0.782343485714286,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 362
-    },
     "DOGEUSD_H1": {
       "chat_id": "-1005770996857",
       "symbol": "DOGEUSD",
@@ -735,6 +721,8 @@
   "sent_crypto_today": 13,
   "sent_forex_today": 1,
   "promo_date": "2026-12-31",
-  "promo_hours_sent": [],
-  "last_promo_idx": 7
+  "promo_hours_sent": [
+    12
+  ],
+  "last_promo_idx": 8
 }
