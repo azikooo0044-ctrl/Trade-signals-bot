@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "sent_today": 18,
+  "sent_today": 19,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -155,20 +155,6 @@
       "digits": 3,
       "status": "TP1_HIT",
       "message_id": 147
-    },
-    "USDCHF_M15": {
-      "chat_id": "-1005770996857",
-      "symbol": "USDCHF",
-      "tf": "M15",
-      "direction": "BUY",
-      "entry": 0.8640847424098423,
-      "sl": 0.8609075899635042,
-      "tp1": 0.8664676067445959,
-      "tp2": 0.8691681863239833,
-      "tp3": 0.872980769259589,
-      "digits": 5,
-      "status": "TP2_HIT",
-      "message_id": 148
     },
     "GBPJPY_M5": {
       "chat_id": "-1005770996857",
@@ -450,48 +436,6 @@
       "status": "OPEN",
       "message_id": 344
     },
-    "ADAUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "ADAUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 0.12968285714285713,
-      "sl": 0.12469642857142857,
-      "tp1": 0.13342267857142853,
-      "tp2": 0.13766114285714282,
-      "tp3": 0.1436448571428571,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 345
-    },
-    "BTCUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "BTCUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 51407.792,
-      "sl": 49648.43,
-      "tp1": 52727.313500000004,
-      "tp2": 54222.7712,
-      "tp3": 56334.005600000004,
-      "digits": 2,
-      "status": "OPEN",
-      "message_id": 351
-    },
-    "BNBUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "BNBUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 473.8237142857143,
-      "sl": 461.17035714285714,
-      "tp1": 483.31373214285713,
-      "tp2": 494.06908571428573,
-      "tp3": 509.2531142857143,
-      "digits": 2,
-      "status": "OPEN",
-      "message_id": 352
-    },
     "BTCUSD_M15": {
       "chat_id": "-1005770996857",
       "symbol": "BTCUSD",
@@ -534,20 +478,6 @@
       "status": "OPEN",
       "message_id": 358
     },
-    "DOGEUSD_M15": {
-      "chat_id": "-1005770996857",
-      "symbol": "DOGEUSD",
-      "tf": "M15",
-      "direction": "BUY",
-      "entry": 0.0478904,
-      "sl": 0.046526,
-      "tp1": 0.048913700000000004,
-      "tp2": 0.050073440000000004,
-      "tp3": 0.05171072,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 361
-    },
     "DOGEUSD_H1": {
       "chat_id": "-1005770996857",
       "symbol": "DOGEUSD",
@@ -561,34 +491,6 @@
       "digits": 4,
       "status": "OPEN",
       "message_id": 364
-    },
-    "USDJPY_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "USDJPY",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 162.40365923200335,
-      "sl": 162.27318398611885,
-      "tp1": 162.5015156664167,
-      "tp2": 162.61241962541854,
-      "tp3": 162.76898992047995,
-      "digits": 3,
-      "status": "TP2_HIT",
-      "message_id": 365
-    },
-    "XRPUSD_H1": {
-      "chat_id": "-1005770996857",
-      "symbol": "XRPUSD",
-      "tf": "H1",
-      "direction": "BUY",
-      "entry": 0.7684588571428572,
-      "sl": 0.7372114285714286,
-      "tp1": 0.7918944285714287,
-      "tp2": 0.8184547428571429,
-      "tp3": 0.8559516571428573,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 366
     },
     "USDCHF_M5": {
       "chat_id": "-1005770996857",
@@ -604,20 +506,6 @@
       "status": "OPEN",
       "message_id": 373
     },
-    "EURUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "EURUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 1.0605368723188129,
-      "sl": 1.0569573743002756,
-      "tp1": 1.0632214958327157,
-      "tp2": 1.0662640691484726,
-      "tp3": 1.0705594667707172,
-      "digits": 5,
-      "status": "OPEN",
-      "message_id": 374
-    },
     "XAGUSD_H1": {
       "chat_id": "-1005770996857",
       "symbol": "XAGUSD",
@@ -631,6 +519,20 @@
       "digits": 3,
       "status": "OPEN",
       "message_id": 380
+    },
+    "USDCHF_M15": {
+      "chat_id": "-1005770996857",
+      "symbol": "USDCHF",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 0.8735192084312439,
+      "sl": 0.8691080123186111,
+      "tp1": 0.8768276055157185,
+      "tp2": 0.8805771222114562,
+      "tp3": 0.8858705575466156,
+      "digits": 5,
+      "status": "OPEN",
+      "message_id": 391
     }
   },
   "cooldowns": {
@@ -670,7 +572,7 @@
     "USDCHF_M5": 1798704874,
     "USDJPY_M15": 1798426066,
     "EURJPY_M15": 1798429968,
-    "USDCHF_M15": 1798430101,
+    "USDCHF_M15": 1798735049,
     "USDJPY_M5": 1798692808,
     "GBPJPY_H1": 1798447782,
     "USDCHF_H1": 1798469351,
@@ -691,7 +593,7 @@
     "ADAUSD_H1": 1798640158
   },
   "sent_crypto_today": 14,
-  "sent_forex_today": 4,
+  "sent_forex_today": 5,
   "promo_date": "2026-12-31",
   "promo_hours_sent": [
     12,
