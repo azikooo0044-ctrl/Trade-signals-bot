@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "sent_today": 1,
+  "sent_today": 2,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -561,6 +561,20 @@
       "digits": 5,
       "status": "OPEN",
       "message_id": 397
+    },
+    "XRPUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "XRPUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 0.7420045714285713,
+      "sl": 0.7382292857142857,
+      "tp1": 0.7448360357142856,
+      "tp2": 0.7480450285714284,
+      "tp3": 0.7525753714285711,
+      "digits": 4,
+      "status": "OPEN",
+      "message_id": 398
     }
   },
   "cooldowns": {
@@ -571,7 +585,7 @@
     "SOLUSD_M5": 1798727671,
     "BNBUSD_H1": 1798513383,
     "ETHUSD_H1": 1798608576,
-    "XRPUSD_M5": 1798689086,
+    "XRPUSD_M5": 1798753760,
     "BNBUSD_M5": 1798678883,
     "ETHUSD_M15": 1798682465,
     "BNBUSD_M15": 1798362763,
@@ -620,7 +634,7 @@
     "GBPUSD_H1": 1798554713,
     "ADAUSD_H1": 1798640158
   },
-  "sent_crypto_today": 0,
+  "sent_crypto_today": 1,
   "sent_forex_today": 1,
   "promo_date": "2027-01-01",
   "promo_hours_sent": [],
