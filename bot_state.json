@@ -72,20 +72,6 @@
       "status": "TP2_HIT",
       "message_id": 67
     },
-    "SOLUSD_M15": {
-      "chat_id": "-1005770996857",
-      "symbol": "SOLUSD",
-      "tf": "M15",
-      "direction": "BUY",
-      "entry": 60.35,
-      "sl": 59.744499999999995,
-      "tp1": 60.804125000000006,
-      "tp2": 61.31880000000001,
-      "tp3": 62.04540000000002,
-      "digits": 2,
-      "status": "TP2_HIT",
-      "message_id": 68
-    },
     "SOLUSD_M5": {
       "chat_id": "-1005770996857",
       "symbol": "SOLUSD",
