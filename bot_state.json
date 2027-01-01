@@ -520,20 +520,6 @@
       "status": "OPEN",
       "message_id": 394
     },
-    "USDJPY_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "USDJPY",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 162.85862470354354,
-      "sl": 162.68721335274833,
-      "tp1": 162.98718321663995,
-      "tp2": 163.13288286481588,
-      "tp3": 163.33857648577012,
-      "digits": 3,
-      "status": "OPEN",
-      "message_id": 395
-    },
     "USDCAD_M5": {
       "chat_id": "-1005770996857",
       "symbol": "USDCAD",
