@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "sent_today": 6,
+  "sent_today": 8,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -545,7 +545,7 @@
       "tp2": 0.7480450285714284,
       "tp3": 0.7525753714285711,
       "digits": 4,
-      "status": "OPEN",
+      "status": "TP2_HIT",
       "message_id": 398
     },
     "USDCAD_M15": {
@@ -573,7 +573,7 @@
       "tp2": 60.96305142857142,
       "tp3": 61.65666857142856,
       "digits": 2,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 401
     },
     "ADAUSD_M5": {
@@ -603,6 +603,34 @@
       "digits": 2,
       "status": "TP1_HIT",
       "message_id": 404
+    },
+    "BNBUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "BNBUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 464.31457142857147,
+      "sl": 462.5242857142857,
+      "tp1": 465.65728571428576,
+      "tp2": 467.17902857142866,
+      "tp3": 469.32737142857155,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 410
+    },
+    "SOLUSD_M15": {
+      "chat_id": "-1005770996857",
+      "symbol": "SOLUSD",
+      "tf": "M15",
+      "direction": "BUY",
+      "entry": 60.586800000000004,
+      "sl": 59.7895,
+      "tp1": 61.18477500000001,
+      "tp2": 61.86248000000001,
+      "tp3": 62.81924000000002,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 412
     }
   },
   "cooldowns": {
@@ -614,14 +642,14 @@
     "BNBUSD_H1": 1798513383,
     "ETHUSD_H1": 1798608576,
     "XRPUSD_M5": 1798753760,
-    "BNBUSD_M5": 1798678883,
+    "BNBUSD_M5": 1798796756,
     "ETHUSD_M15": 1798682465,
     "BNBUSD_M15": 1798362763,
     "ADAUSD_M5": 1798784796,
     "LTCUSD_M5": 1798363021,
     "DOGEUSD_M15": 1798688817,
     "DOGEUSD_M5": 1798393534,
-    "SOLUSD_M15": 1798365448,
+    "SOLUSD_M15": 1798796901,
     "SOLUSD_H1": 1798365316,
     "XRPUSD_M15": 1798675498,
     "XRPUSD_H1": 1798692948,
@@ -662,7 +690,7 @@
     "GBPUSD_H1": 1798554713,
     "ADAUSD_H1": 1798640158
   },
-  "sent_crypto_today": 4,
+  "sent_crypto_today": 6,
   "sent_forex_today": 2,
   "promo_date": "2027-01-01",
   "promo_hours_sent": [
