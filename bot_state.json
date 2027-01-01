@@ -590,20 +590,6 @@
       "status": "TP1_HIT",
       "message_id": 404
     },
-    "BNBUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "BNBUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 464.31457142857147,
-      "sl": 462.5242857142857,
-      "tp1": 465.65728571428576,
-      "tp2": 467.17902857142866,
-      "tp3": 469.32737142857155,
-      "digits": 2,
-      "status": "OPEN",
-      "message_id": 410
-    },
     "SOLUSD_M15": {
       "chat_id": "-1005770996857",
       "symbol": "SOLUSD",
@@ -643,7 +629,7 @@
       "tp2": 0.1319891428571428,
       "tp3": 0.13485885714285706,
       "digits": 4,
-      "status": "OPEN",
+      "status": "TP1_HIT",
       "message_id": 416
     }
   },
@@ -708,7 +694,8 @@
   "sent_forex_today": 2,
   "promo_date": "2027-01-01",
   "promo_hours_sent": [
-    12
+    12,
+    19
   ],
-  "last_promo_idx": 10
+  "last_promo_idx": 11
 }
