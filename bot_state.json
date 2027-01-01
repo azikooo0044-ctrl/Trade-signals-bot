@@ -590,20 +590,6 @@
       "status": "OPEN",
       "message_id": 412
     },
-    "DOGEUSD_M15": {
-      "chat_id": "-1005770996857",
-      "symbol": "DOGEUSD",
-      "tf": "M15",
-      "direction": "BUY",
-      "entry": 0.0465916,
-      "sl": 0.045984,
-      "tp1": 0.0470473,
-      "tp2": 0.04756376,
-      "tp3": 0.048292879999999996,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 414
-    },
     "ADAUSD_M5": {
       "chat_id": "-1005770996857",
       "symbol": "ADAUSD",
@@ -617,20 +603,6 @@
       "digits": 4,
       "status": "TP1_HIT",
       "message_id": 416
-    },
-    "XRPUSD_M5": {
-      "chat_id": "-1005770996857",
-      "symbol": "XRPUSD",
-      "tf": "M5",
-      "direction": "BUY",
-      "entry": 0.753316,
-      "sl": 0.74834,
-      "tp1": 0.7570479999999999,
-      "tp2": 0.7612776,
-      "tp3": 0.7672488,
-      "digits": 4,
-      "status": "OPEN",
-      "message_id": 424
     }
   },
   "cooldowns": {
