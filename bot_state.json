@@ -394,20 +394,6 @@
       "status": "TP1_HIT",
       "message_id": 329
     },
-    "ETHUSD_M15": {
-      "chat_id": "-1005770996857",
-      "symbol": "ETHUSD",
-      "tf": "M15",
-      "direction": "BUY",
-      "entry": 1636.8710285714285,
-      "sl": 1552.3422142857144,
-      "tp1": 1700.267639285714,
-      "tp2": 1772.1171314285712,
-      "tp3": 1873.551708571428,
-      "digits": 2,
-      "status": "OPEN",
-      "message_id": 357
-    },
     "LTCUSD_H1": {
       "chat_id": "-1005770996857",
       "symbol": "LTCUSD",
