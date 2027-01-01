@@ -665,6 +665,8 @@
   "sent_crypto_today": 4,
   "sent_forex_today": 2,
   "promo_date": "2027-01-01",
-  "promo_hours_sent": [],
-  "last_promo_idx": 9
+  "promo_hours_sent": [
+    12
+  ],
+  "last_promo_idx": 10
 }
