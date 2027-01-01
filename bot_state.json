@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "sent_today": 4,
+  "sent_today": 6,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -575,10 +575,38 @@
       "digits": 2,
       "status": "OPEN",
       "message_id": 401
+    },
+    "ADAUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "ADAUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 0.12463371428571429,
+      "sl": 0.12333785714285714,
+      "tp1": 0.12560560714285715,
+      "tp2": 0.12670708571428574,
+      "tp3": 0.12826211428571432,
+      "digits": 4,
+      "status": "OPEN",
+      "message_id": 403
+    },
+    "BTCUSD_M5": {
+      "chat_id": "-1005770996857",
+      "symbol": "BTCUSD",
+      "tf": "M5",
+      "direction": "BUY",
+      "entry": 49292.78171428572,
+      "sl": 49100.98285714286,
+      "tp1": 49436.63085714286,
+      "tp2": 49599.65988571429,
+      "tp3": 49829.81851428572,
+      "digits": 2,
+      "status": "OPEN",
+      "message_id": 404
     }
   },
   "cooldowns": {
-    "BTCUSD_M5": 1798678883,
+    "BTCUSD_M5": 1798784940,
     "BTCUSD_M15": 1798679032,
     "BTCUSD_H1": 1798360534,
     "ETHUSD_M5": 1798678736,
@@ -589,7 +617,7 @@
     "BNBUSD_M5": 1798678883,
     "ETHUSD_M15": 1798682465,
     "BNBUSD_M15": 1798362763,
-    "ADAUSD_M5": 1798678736,
+    "ADAUSD_M5": 1798784796,
     "LTCUSD_M5": 1798363021,
     "DOGEUSD_M15": 1798688817,
     "DOGEUSD_M5": 1798393534,
@@ -634,7 +662,7 @@
     "GBPUSD_H1": 1798554713,
     "ADAUSD_H1": 1798640158
   },
-  "sent_crypto_today": 2,
+  "sent_crypto_today": 4,
   "sent_forex_today": 2,
   "promo_date": "2027-01-01",
   "promo_hours_sent": [],
