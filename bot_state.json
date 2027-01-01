@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "sent_today": 11,
+  "date": "2027-01-02",
+  "sent_today": 0,
   "active": {
     "LTCUSD_M15": {
       "chat_id": "-1005770996857",
@@ -690,12 +690,9 @@
     "GBPUSD_H1": 1798554713,
     "ADAUSD_H1": 1798640158
   },
-  "sent_crypto_today": 9,
-  "sent_forex_today": 2,
-  "promo_date": "2027-01-01",
-  "promo_hours_sent": [
-    12,
-    19
-  ],
+  "sent_crypto_today": 0,
+  "sent_forex_today": 0,
+  "promo_date": "2027-01-02",
+  "promo_hours_sent": [],
   "last_promo_idx": 11
 }
