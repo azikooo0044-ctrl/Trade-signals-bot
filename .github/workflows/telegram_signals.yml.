@@ -53,7 +53,7 @@ jobs:
           PRICE_30D: "$29"
           PRICE_90D: "$123"
           PRICE_365D: "$249"
-          CONTACT_HANDLE: "@TradingAnalystApp"
+          CONTACT_HANDLE: "@TradingAnalystOfficialll"
         run: python3 telegram_signal_bot.py
 
       - name: Save bot state (daily counter & active ideas)
